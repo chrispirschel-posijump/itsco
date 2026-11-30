@@ -619,7 +619,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     title: 'Building a 2027 IT Roadmap: What CEOs Should Include',
     category: 'Business Insights',
     excerpt:
-      "A 2027 IT roadmap isn't a template — it's a framework for the decisions the year will demand. Here's what every CEO of a 50–500 person company should include in theirs.",
+      "A 2027 IT roadmap is a framework for the decisions the year will demand. Here's what every CEO of a 50–500 person company should include in theirs.",
     heroImage: '/images/hero/blog/airfocus-v89zhr0iBFY-unsplash.jpg',
     publishedDate: '2027-01-04',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
@@ -627,7 +627,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'What is an IT roadmap?',
         answer:
-          "An IT roadmap is a framework for the technology decisions a business will face over time — organized by horizon (this quarter, next quarter, this year, three years out), with every major line tied to a business outcome. It's distinct from a project list (what IT wants to do) and a budget (how much to spend); the roadmap answers why and when.",
+          "An IT roadmap is a framework for the technology decisions a business will face over time. It's organized by horizon (this quarter, next quarter, this year, three years out), and every major line ties to a business outcome. A project list covers what IT wants to do, and a budget covers how much to spend. The roadmap answers why and when.",
       },
       {
         question: 'What should a 2027 IT roadmap include?',
@@ -642,7 +642,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: "Who should build a company's IT roadmap?",
         answer:
-          "Ideally the person who will own its ongoing rhythm — a full-time CIO if you have one with strategic bandwidth (rare below 500 employees), or more commonly a fractional CIO who owns both the roadmap and its review cadence. A one-off consultant can build the document but not the rhythm, so it works only as an entry point. The roadmap your MSP builds without you is the one you won't defend under budget pressure.",
+          "Ideally, the person who will own its ongoing rhythm. That's a full-time CIO if you have one with strategic bandwidth (rare below 500 employees) or, more commonly, a fractional CIO who owns both the roadmap and its review cadence. A one-off consultant can build the document but not the rhythm, so it works only as an entry point. The roadmap your MSP builds without you is the one you won't defend under budget pressure.",
       },
     ],
     draft: true,
@@ -666,7 +666,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     title: 'Cloud Migration Cost in 2027: How to Plan the Budget',
     category: 'Cloud',
     excerpt:
-      "Cloud migration costs blow budgets in predictable ways. Here's what CFOs of 50–500 person companies should budget for a 2027 migration — including the hidden line items.",
+      "Cloud migration costs blow budgets in predictable ways. Here's what CFOs of 50–500 person companies should budget for a 2027 migration, including the hidden line items.",
     heroImage: '/images/hero/blog/scott-graham-5fNmWej4tAA-unsplash.jpg',
     publishedDate: '2026-12-21',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
@@ -674,7 +674,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'How much does cloud migration cost in 2027?',
         answer:
-          "It varies widely by workload, but the structure is consistent: assessment and planning typically run $15K–$40K, execution should be budgeted at roughly 1.5x the vendor's engineering estimate, and a 3–12 month dual-run period means paying for both environments at once. The costs that blow budgets are the ones left off proposals — data egress, integration overrun, and that dual-run overlap.",
+          "It varies widely by workload, but the structure is consistent: assessment and planning typically run $15K–$40K, execution should be budgeted at roughly 1.5x the vendor's engineering estimate, and a 3–12 month dual-run period means paying for both environments at once. The costs that blow budgets are the ones left off proposals: data egress, integration overrun, and the dual-run overlap.",
       },
       {
         question: 'What are the hidden costs of cloud migration?',
@@ -684,12 +684,12 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'Is cloud always cheaper than on-prem?',
         answer:
-          "No — and that assumption stopped being universally true around 2023. Flexera's 2026 report found wasted cloud spend rose to 29% and that ~21% of workloads have been repatriated. Steady-state databases, scheduled batch processing, high-egress pipelines, and fixed high-utilization compute are often cheaper on-prem. Cloud still wins for bursty, unpredictable, globally distributed, or experimental workloads. It's a per-workload decision, not a directional one.",
+          "No. That assumption stopped being universally true around 2023. Flexera's 2026 report found wasted cloud spend rose to 29% and that ~21% of workloads have been repatriated. Steady-state databases, scheduled batch processing, high-egress pipelines, and fixed high-utilization compute are often cheaper on-prem. Cloud still wins for bursty, unpredictable, globally distributed, or experimental workloads. Make the call workload by workload.",
       },
       {
         question: 'When should a company consider cloud repatriation?',
         answer:
-          "When a workload has become predictable and steady-state — the elasticity premium you're paying no longer buys anything. The canonical example is 37signals, which cut its bill from $3.2M to $1.3M a year by moving predictable workloads off AWS. A practical trigger: build a 12-month repatriation review into every migration, flagging workloads whose costs and usage patterns suggest they'd run cheaper on owned hardware.",
+          "When a workload has become predictable and steady-state, so the premium you pay for elasticity no longer buys anything. The canonical example is 37signals, which cut its bill from $3.2M to $1.3M a year by moving predictable workloads off AWS. A practical trigger: build a 12-month repatriation review into every migration, flagging workloads whose costs and usage patterns suggest they'd run cheaper on owned hardware.",
       },
     ],
     draft: true,
@@ -710,7 +710,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'What is shadow AI?',
         answer:
-          "Shadow AI is the use of AI tools by employees without IT or executive approval or oversight: pasting company data into ChatGPT, running code through a personal Copilot account, uploading files to a free AI service. MIT found that workers at more than 90% of the companies it surveyed use personal AI tools for work, often without IT's knowledge. IBM's 2025 breach report found that one in five organizations had a breach caused by shadow AI, and companies with heavy shadow AI use paid about $670,000 more per breach.",
+          "Shadow AI is the use of AI tools by employees without IT or executive approval or oversight: pasting company data into ChatGPT, running code through a personal Copilot account, or uploading files to a free AI service. MIT found that workers at more than 90% of companies do this regardless of official policy, and IBM found shadow AI involved in 20% of data breaches, adding an average of $670,000 to the cost.",
       },
       {
         question: "What should a small or mid-sized company's AI governance policy include?",
@@ -720,7 +720,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'Which AI governance framework should a 50–500 person company use?',
         answer:
-          "Start with the NIST AI Risk Management Framework. It's free, practical, and doesn't assume enterprise scale. ISO/IEC 42001 is worth adopting if a customer or contract will require certification, and the EU AI Act's risk-classification approach is a useful mental model even for US-only companies. Pick one as scaffolding and adapt it to your size rather than inventing your own.",
+          "Start with the NIST AI Risk Management Framework. It's free and practical, and it doesn't assume enterprise scale. ISO/IEC 42001 is worth adopting if a customer or contract will require certification, and the EU AI Act's risk-classification approach is a useful mental model even for US-only companies. Pick one as scaffolding and adapt it to your size rather than inventing your own.",
       },
       {
         question: 'Who should be accountable for AI governance: IT, legal, or the CEO?',
