@@ -29,17 +29,16 @@ export const metadata: Metadata = {
     "Managed IT services, cybersecurity & compliance, and cloud solutions for businesses in NC, SC, and VA. Trusted since 1996.",
   applicationName: "ITSco",
   authors: [{ name: "ITSco" }],
-  // Global Open Graph defaults. Individual pages can override with page-
-  // specific titles, descriptions, and images via their own metadata exports
-  // — anything they don't set inherits from these defaults.
+  // Global Open Graph defaults. No url, title or description here: most
+  // pages only set title/description/canonical, so values here would make
+  // every shared link preview as the homepage. Without them, Next.js fills
+  // og:title and twitter:title from each page's own title, and link previews
+  // use the page's own description. Pages that declare their own openGraph
+  // (homepage, pillar pages) are unchanged.
   openGraph: {
     type: "website",
     siteName: "ITSco",
     locale: "en_US",
-    url: "https://www.itsco.com/",
-    title: "ITSco | The ROI-Driven IT Services Company",
-    description:
-      "Managed IT services, cybersecurity & compliance, and cloud solutions for businesses in NC, SC, and VA. Trusted since 1996.",
     images: [
       {
         url: "/images/og-default.png",
@@ -51,9 +50,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ITSco | The ROI-Driven IT Services Company",
-    description:
-      "Managed IT services, cybersecurity & compliance, and cloud solutions for businesses in NC, SC, and VA. Trusted since 1996.",
     images: ["/images/og-default.png"],
   },
 };
@@ -80,7 +76,24 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${montserrat.variable} ${prata.variable} h-full antialiased`}>
+    <html
+      lang="en"
+      className={`${montserrat.variable} ${prata.variable} h-full antialiased`}
+      // The head script below adds the "fx" class before hydration.
+      suppressHydrationWarning
+    >
+      <head>
+        {/* Scroll fade-ins (components/ScrollAnimations.tsx) only hide content
+            once this class is present, so the server HTML is always readable:
+            no-JS crawlers, link previews and Search Console screenshots see
+            the text. Skipped for reduced-motion users. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "if(!window.matchMedia||!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('fx')}",
+          }}
+        />
+      </head>
       {GTM_ID && (
         <Script id="gtm-init" strategy="afterInteractive">
           {`if(window.location.hostname==='${CANONICAL_HOSTNAME}'){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

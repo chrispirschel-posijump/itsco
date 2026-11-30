@@ -56,3 +56,11 @@ body {
 .animate-drift-1 { animation: drift-1 14s ease-in-out infinite; }
 .animate-drift-2 { animation: drift-2 18s ease-in-out infinite; }
 .animate-drift-3 { animation: drift-3 12s ease-in-out infinite; }
+
+/* Scroll fade-ins (components/ScrollAnimations.tsx). Content is hidden only
+   when html.fx is set by the head script in app/layout.tsx, so the server
+   HTML stays readable without JavaScript. */
+.fx [data-fade="hidden"] {
+  opacity: 0;
+  transform: translateY(var(--fade-y, 20px));
+}

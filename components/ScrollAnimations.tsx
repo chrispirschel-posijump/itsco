@@ -93,9 +93,11 @@ export function FadeUp({
     <div
       ref={ref}
       className={className}
+      // Hidden state lives in globals.css under html.fx, so content is
+      // visible in the server HTML and whenever JavaScript doesn't run.
+      data-fade={visible ? "shown" : "hidden"}
       style={{
-        opacity: visible ? 1 : 0,
-        transform: visible ? "translateY(0)" : "translateY(20px)",
+        ["--fade-y" as string]: "20px",
         transition: `opacity 0.6s ease-out ${delay}ms, transform 0.6s ease-out ${delay}ms`,
       }}
     >
@@ -123,9 +125,9 @@ export function StaggerChildren({
         <div
           key={i}
           className="h-full"
+          data-fade={visible ? "shown" : "hidden"}
           style={{
-            opacity: visible ? 1 : 0,
-            transform: visible ? "translateY(0)" : "translateY(16px)",
+            ["--fade-y" as string]: "16px",
             transition: `opacity 0.5s ease-out ${i * stagger}ms, transform 0.5s ease-out ${i * stagger}ms`,
           }}
         >
