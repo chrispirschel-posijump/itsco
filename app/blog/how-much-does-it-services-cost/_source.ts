@@ -19,7 +19,7 @@ export const ARTICLE = [
   { type: 'h3', text: 'Per User, Per Month' },
   {
     type: 'p',
-    text: 'The dominant pricing model in managed IT services. A flat monthly fee per active user that covers helpdesk, monitoring, patching, basic security, and ongoing maintenance. Typical ranges: $100-$250 per user per month for fully managed IT services that include cybersecurity operations and strategic capacity.',
+    text: 'The dominant pricing model in managed IT services. A flat monthly fee per active user that covers helpdesk, monitoring, patching, basic security, and ongoing maintenance. Typical ranges: $100-$200 per user per month for fully managed IT services that include cybersecurity operations and strategic capacity, with servers priced separately.',
   },
 
   { type: 'h3', text: 'Per Device, Per Month' },

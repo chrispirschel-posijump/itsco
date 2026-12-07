@@ -72,7 +72,7 @@ const FAQS = [
   {
     question: "How is managed IT services pricing structured?",
     answerText:
-      "We've been doing this long enough to know that no two companies are the same. To give you the most cost-effective, comprehensive approach, we recommend scheduling a free consultation to discuss your needs. See the ROI of managed IT services for the four dimensions we measure every quarter.",
+      "Managed IT services typically cost about $100 to $200 per user per month. Where you land depends on how much support your team needs and your security and compliance requirements. Servers and specialized systems are priced separately. For an estimate, try our IT Investment Calculator.",
   },
   {
     question: "What is the difference between a managed services provider and an in-house IT team?",
@@ -623,23 +623,14 @@ function FAQSection() {
               {FAQS[1].question}
             </h3>
             <p className="text-base text-itsco-body leading-relaxed">
-              We&apos;ve been doing this long enough to know that no two companies are the same. To give you the most cost-effective, comprehensive approach, we recommend{" "}
-              <a
-                href={FAQ_CALENDLY}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-itsco-red font-semibold underline underline-offset-4 decoration-itsco-red/30 hover:decoration-itsco-red transition-[text-decoration-color] duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-itsco-red active:opacity-70 rounded-sm"
-              >
-                scheduling a free consultation
-              </a>{" "}
-              to discuss your needs. See the{" "}
+              Managed IT services typically cost about $100 to $200 per user per month. Where you land depends on how much support your team needs and your security and compliance requirements. Servers and specialized systems are priced separately. For an estimate, try our{" "}
               <Link
-                href="/maximize-roi-with-managed-it-services"
+                href="/it-investment-calculator"
                 className="text-itsco-red font-semibold underline underline-offset-4 decoration-itsco-red/30 hover:decoration-itsco-red transition-[text-decoration-color] duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-itsco-red active:opacity-70 rounded-sm"
               >
-                ROI of managed IT services
-              </Link>{" "}
-              for the four dimensions we measure every quarter.
+                IT Investment Calculator
+              </Link>
+              .
             </p>
           </div>
 

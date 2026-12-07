@@ -145,7 +145,7 @@ export const CONTENT: CityServiceContent = {
     {
       question: 'How much does IT outsourcing cost in Raleigh?',
       answer: [
-        'Cost depends on how many users and devices you have, which services you outsource, and your security and compliance needs. Instead of hiring for each skill, you get a full team\'s range of expertise for one monthly cost. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate in about two minutes.',
+        'Fully outsourced managed IT typically runs about $100 to $200 per user per month, with servers priced separately. Where you land depends on which services you outsource and your security and compliance needs. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate in about two minutes.',
       ],
     },
     {

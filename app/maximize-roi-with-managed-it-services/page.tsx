@@ -132,7 +132,7 @@ const DIMENSIONS = [
   {
     icon: DollarSign,
     title: 'Financial Savings',
-    description: 'MSP services average $100-$250 per user per month. A full-time IT hire costs an average of $97,430 per year before benefits, training, or turnover. The math is straightforward. Standardized tools, consolidated vendors, and reduced redundant spend typically yield an additional 10-20% savings annually.',
+    description: 'Managed IT services typically run $100-$200 per user per month, with servers priced separately. A full-time IT hire costs an average of $97,430 per year before benefits, training, or turnover. The math is straightforward. Standardized tools, consolidated vendors, and reduced redundant spend typically yield an additional 10-20% savings annually.',
   },
   {
     icon: Clock,

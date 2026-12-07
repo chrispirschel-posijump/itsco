@@ -79,7 +79,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   { type: 'h2', text: 'The Frameworks Worth Borrowing' },
   {
     type: 'p',
-    text: "You don't need to invent governance from scratch. The NIST AI Risk Management Framework is a free, federal-grade structure for exactly the questions above. ISO/IEC 42001 is the international AI management standard if you need something certifiable. And the EU AI Act's risk-classification approach — sorting AI uses by potential harm rather than by technology — is a useful mental model even for US companies nobody in Brussels is regulating. Treat all 3 as scaffolding for the conversation, not as shortcut answers; a framework nobody operationalizes is a PDF.",
+    text: "You don't need to invent governance from scratch. The NIST AI Risk Management Framework is a free, federal-grade structure for exactly the questions above. ISO/IEC 42001 is the international AI management standard if you need something certifiable. And the EU AI Act's risk-classification approach — sorting AI uses by potential harm rather than by technology — is a useful mental model even for US companies nobody in Brussels is regulating. Treat all 3 as scaffolding for the conversation, not as shortcut answers; a framework nobody operationalizes is a PDF. For the company-wide version, including the AI tools employees already use without approval, see [AI Governance and Shadow AI: What Every CEO Should Know](/blog/ai-governance-shadow-ai-ceo-guide).",
   },
 
   // ── H2 · What to Do Next ─────────────────────────────────────────────────
