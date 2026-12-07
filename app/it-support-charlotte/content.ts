@@ -138,7 +138,7 @@ export const CONTENT: CityServiceContent = {
     {
       question: 'How much does IT support cost in Charlotte?',
       answer: [
-        'IT support cost depends on how many users and devices you have, how much security and compliance work you need, and whether you want full coverage or targeted help. ITSco offers monthly plans based on users and devices, plus hourly pricing for projects. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate in about two minutes.',
+        'Managed IT typically runs about $100 to $200 per user per month, with servers priced separately. Where you land depends on how much support and security work you need. ITSco also offers hourly pricing for projects. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate in about two minutes.',
       ],
     },
     {

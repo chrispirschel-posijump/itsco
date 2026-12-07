@@ -168,7 +168,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   },
   {
     type: 'p',
-    text: 'All-in, a complete security stack for a company this size typically lands between $100 and $200 per user per month, with the monitoring layer as the biggest line item.',
+    text: 'Added up, these security controls come to roughly $50 to $130 per user per month for a company this size, with the monitoring layer as the biggest line item. If you already have a managed IT agreement, some of this may already be covered.',
   },
   {
     type: 'p',

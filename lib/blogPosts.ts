@@ -217,21 +217,14 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     draft: true,
   },
   // ── Post 10 of the editorial roadmap ─────────────────────────────────────
-  // Scheduled for 2026-12-07. Flip draft: false and redeploy on Dec 7.
-  //
-  // PRE-PUBLISH DECISION: IBM's 2026 Cost of a Data Breach edition
-  // reports shadow-AI incidents at 43% (vs 20% cited from 2025 edition
-  // here). The 2025 numbers are more established; 2026 more current.
-  // Decide which citation carries the stronger signal before publish.
-  //
-  // When this publishes, consider adding a forward-link from Post 6 back
-  // to this piece — the roadmap plans them as an executive AI pair.
+  // Published Dec 2026. Facts re-verified Dec 7 (see _source.ts header);
+  // em dashes removed; Post 6 links forward to this piece.
   {
     slug: 'ai-governance-shadow-ai-ceo-guide',
     title: 'AI Governance and Shadow AI: What Every CEO Should Know',
     category: 'AI',
     excerpt:
-      "Your employees are already using AI tools you didn't approve. Here's what every CEO of a 50–500 person company needs to know about governance — and what to do about it.",
+      "Your employees are already using AI tools you didn't approve. Here's what every CEO of a 50–500 person company needs to know about governance, and what to do about it.",
     heroImage: '/images/hero/blog/alicia-christin-gerald-zg2QkSkXoq0-unsplash.jpg',
     publishedDate: '2026-12-07',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
@@ -239,25 +232,25 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'What is shadow AI?',
         answer:
-          "Shadow AI is the use of AI tools by employees without IT or executive approval or oversight — pasting company data into ChatGPT, running code through a personal Copilot account, uploading files to a free AI service. MIT found that workers at more than 90% of companies do this regardless of official policy, and IBM found shadow AI involved in 20% of data breaches, adding an average of $670,000 to the cost.",
+          "Shadow AI is the use of AI tools by employees without IT or executive approval or oversight: pasting company data into ChatGPT, running code through a personal Copilot account, uploading files to a free AI service. MIT found that workers at more than 90% of the companies it surveyed use personal AI tools for work, often without IT's knowledge. IBM's 2025 breach report found that one in five organizations had a breach caused by shadow AI, and companies with heavy shadow AI use paid about $670,000 more per breach.",
       },
       {
         question: "What should a small or mid-sized company's AI governance policy include?",
         answer:
-          "At minimum: a named list of approved AI tools, a named list of data that may never enter any AI system (customer PII, client-confidential material, regulated data, IP), a single accountable executive owner, a monthly data-flow review, an intake process for new AI proposals, and an incident-response addendum for AI-specific events. Two pages is enough — specificity matters more than length.",
+          "At minimum: a named list of approved AI tools, a named list of data that may never enter any AI system (customer PII, client-confidential material, regulated data, IP), a single accountable executive owner, a monthly data-flow review, an intake process for new AI proposals, and an incident-response addendum for AI-specific events. Two pages is enough. Specificity matters more than length.",
       },
       {
         question: 'Which AI governance framework should a 50–500 person company use?',
         answer:
-          "Start with the NIST AI Risk Management Framework — it's free, practical, and doesn't assume enterprise scale. ISO/IEC 42001 is worth adopting if a customer or contract will require certification, and the EU AI Act's risk-classification approach is a useful mental model even for US-only companies. Pick one as scaffolding and adapt it to your size rather than inventing your own.",
+          "Start with the NIST AI Risk Management Framework. It's free, practical, and doesn't assume enterprise scale. ISO/IEC 42001 is worth adopting if a customer or contract will require certification, and the EU AI Act's risk-classification approach is a useful mental model even for US-only companies. Pick one as scaffolding and adapt it to your size rather than inventing your own.",
       },
       {
-        question: 'Who should be accountable for AI governance — IT, legal, or the CEO?',
+        question: 'Who should be accountable for AI governance: IT, legal, or the CEO?',
         answer:
-          "The CEO owns three things that can't be delegated: knowing what data flows into which AI systems, deciding the incident-response plan in advance, and maintaining documented decisions on high-risk AI uses. IT handles implementation and legal advises on exposure, but the executive owns the accountability — an ungoverned AI decision carries the same weight as any other affirmation an executive signs.",
+          "The CEO owns three things that can't be delegated: knowing what data flows into which AI systems, deciding the incident-response plan in advance, and maintaining documented decisions on high-risk AI uses. IT handles implementation and legal advises on exposure, but the executive owns the accountability. An ungoverned AI decision carries the same weight as any other affirmation an executive signs.",
       },
     ],
-    draft: true,
+    draft: false,
   },
   // ── Post 9 of the editorial roadmap ──────────────────────────────────────
   // Published 2026-11-19 (moved up from Nov 23). Pre-publish refresh done Nov 16.

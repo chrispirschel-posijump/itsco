@@ -95,6 +95,12 @@ export const CONTENT: CityServiceContent = {
       ],
     },
     {
+      question: 'How much do managed IT services cost in Raleigh?',
+      answer: [
+        'Managed IT typically runs about $100 to $200 per user per month, with servers priced separately. Where you land depends on how much support your team needs and your security and compliance requirements. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate in about two minutes.',
+      ],
+    },
+    {
       question: 'Does ITSco offer co-managed IT for Raleigh companies that already have an IT team?',
       answer: [
         'Yes. Co-managed IT lets your internal IT manager or team keep ownership of daily priorities while ITSco adds what is hard to staff in-house: 24/7 monitoring, after-hours coverage, specialist tools, and senior engineers for projects. Responsibilities are split in writing, so nothing falls between teams. Our guide to [staff augmentation vs. managed services](/blog/staff-augmentation-vs-managed-services) compares the options.',

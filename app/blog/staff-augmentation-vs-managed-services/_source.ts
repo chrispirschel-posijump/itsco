@@ -108,7 +108,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   },
   {
     type: 'p',
-    text: 'With managed services, you pay a predictable monthly fee for an agreed scope, so IT stops producing surprise bills. A good provider should cost less than building the same coverage in-house and deliver a better return than open-ended contractor hours. To see what managed IT would cost for your team, try the [IT Investment Calculator](/it-investment-calculator).',
+    text: 'With managed services, you pay a predictable monthly fee for an agreed scope, so IT stops producing surprise bills. Managed IT typically runs about $100 to $200 per user per month, with servers priced separately. A good provider should cost less than building the same coverage in-house and deliver a better return than open-ended contractor hours. To see what managed IT would cost for your team, try the [IT Investment Calculator](/it-investment-calculator).',
   },
 
   { type: 'h2', text: 'Which Model Fits Your Business?' },

@@ -54,7 +54,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   { type: 'h3', text: 'Model 2: Fully Managed (MSP)' },
   {
     type: 'p',
-    text: "You contract the whole function to a [managed IT services](/managed-it-services) provider for a per-user monthly fee — typically $125–$250 per user per month all-in, with the spread driven by your security stack and industry requirements. A law firm with compliance obligations sits at the top of the range; a company with simple needs sits near the bottom.",
+    text: "You contract the whole function to a [managed IT services](/managed-it-services) provider for a per-user monthly fee, typically $100 to $200 per user per month with servers priced separately. The spread is driven by your security stack and industry requirements, and software, hardware, and projects sit on top of it in the total IT budget below. A law firm with compliance obligations sits at the top of the range; a company with simple needs sits near the bottom.",
   },
   {
     type: 'p',

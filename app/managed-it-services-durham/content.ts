@@ -117,7 +117,7 @@ export const CONTENT: CityServiceContent = {
     {
       question: 'How much do managed IT services cost in Durham?',
       answer: [
-        'Most Durham businesses pay a fixed monthly fee based on their number of users and devices, rather than hourly break-fix rates. Pricing scales with company size and the services included. Use our free IT Investment Calculator to estimate your monthly cost, or book a consultation for a quote tied to your environment.',
+        'Managed IT typically runs about $100 to $200 per user per month, with servers priced separately. Most Durham businesses pay that fixed monthly fee instead of hourly break-fix rates, and where you land depends on your support and security needs. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate in about two minutes.',
       ],
     },
     {
