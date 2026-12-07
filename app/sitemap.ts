@@ -35,6 +35,8 @@ const EXCLUDED_ROUTES = new Set<string>([
   '/transportation-logistics-it-services',
   '/real-estate-it-services',
   '/marketing-it-services',
+  // Hidden reference page, reachable by URL only (noindexed)
+  '/it-investment-calculator/basis-of-estimate',
 ])
 
 // Priority tiers — higher = more important. Google treats these as relative
