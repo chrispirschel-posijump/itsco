@@ -124,13 +124,31 @@ export const CONTENT: ServiceSubContent = {
     {
       question: 'How is this different from your Technology Due Diligence service?',
       answer: [
-        "They're closely related — IT Due Diligence for M&A applies the same rigor specifically to a merger or acquisition, with added focus on post-deal integration planning and how findings affect deal terms. We'll scope to your situation.",
+        "They're closely related. IT Due Diligence for M&A applies the same rigor specifically to a merger or acquisition, with added focus on post-deal integration planning and how findings affect deal terms. We'll scope to your situation.",
       ],
     },
     {
       question: 'When in the deal process should IT due diligence happen?',
       answer: [
-        'Before close — ideally during the diligence window alongside financial and legal review, so technical findings can still influence price, terms, and conditions. We can also fast-track a review when timelines are tight.',
+        'Before close, ideally during the diligence window alongside financial and legal review, so technical findings can still influence price, terms, and conditions. We can also fast-track a review when timelines are tight.',
+      ],
+    },
+    {
+      question: "What does IT due diligence cover before an acquisition?",
+      answer: [
+        "It reviews the target's servers, endpoints, cloud, and network; its cybersecurity policies, firewalls, and intrusion detection; its disaster recovery and support processes; and its software licensing, vendor contracts, and regulatory compliance. ITSco scores each area and delivers a plain-language report on risks, cost-saving opportunities, and what the combined business will need. See [technology due diligence](/tech-due-diligence-for-businesses).",
+      ],
+    },
+    {
+      question: "Can IT problems change the price or terms of a deal?",
+      answer: [
+        "Yes. After two data breaches came to light at Yahoo, Verizon [cut its purchase price by $350 million](https://www.sec.gov/Archives/edgar/data/0001011006/000119312517049548/d353690dex991.htm) and split certain breach liabilities. Marriott learned after closing: a 2014 attack inside Starwood's systems went undetected until 2018, and the UK regulator [fined Marriott £18.4 million](https://ico.org.uk/media2/migrated/2618524/marriott-international-inc-mpn-20201030.pdf). Finding problems before you sign is what gives you leverage.",
+      ],
+    },
+    {
+      question: "What happens to IT after the deal closes?",
+      answer: [
+        "The integration plan built during due diligence becomes the day-one playbook: which systems connect first, how users, data, and email move over, and which risks get fixed before the networks are joined. ITSco's engineering team can carry that plan through, and [managed IT services](/managed-it-services) can run the combined environment afterward.",
       ],
     },
   ],
