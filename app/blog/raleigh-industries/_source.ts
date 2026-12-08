@@ -28,7 +28,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Source: Link"
+    "text": "Source: [Macrotrends](https://www.macrotrends.net/cities/23110/raleigh/population)"
   },
   {
     "type": "p",

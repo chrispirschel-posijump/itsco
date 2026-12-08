@@ -147,8 +147,8 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "Strategic Planning For IT",
-      "5 Tips for Improving Cybersecurity for Remote Network"
+      "[Strategic Planning For IT](/blog/ultimate-it-strategic-planning-guide)",
+      "[5 Tips for Improving Cybersecurity for Remote Network](/blog/cyber-security-work-from-home)"
     ]
   },
   {

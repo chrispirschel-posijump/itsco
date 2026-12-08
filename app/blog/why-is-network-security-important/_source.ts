@@ -48,7 +48,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Learn More"
+    "text": "[Learn more about network security](/network-security)"
   },
   {
     "type": "h2",

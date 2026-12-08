@@ -152,8 +152,8 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "The Benefits of Managed IT Services",
-      "What Are Managed IT Services and What Do They Include?"
+      "[The Benefits of Managed IT Services](/blog/benefits-of-managed-it-services)",
+      "[What Are Managed IT Services and What Do They Include?](/blog/what-are-managed-it-services)"
     ]
   },
   {

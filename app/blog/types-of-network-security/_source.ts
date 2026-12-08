@@ -73,7 +73,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Source: TechTarget"
+    "text": "Source: [TechTarget](https://www.techtarget.com/searchnetworking/definition/network-security)"
   },
   {
     "type": "p",
@@ -153,7 +153,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Source: Research Gate"
+    "text": "Source: [Research Gate](https://www.researchgate.net/figure/Classification-of-network-security-threats_fig1_224771078)"
   },
   {
     "type": "p",

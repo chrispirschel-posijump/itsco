@@ -41,9 +41,9 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "5 Tips for Improving Cybersecurity for Remote Work",
-      "Strategic Planning for IT",
-      "How To Write a Network Security Plan"
+      "[5 Tips for Improving Cybersecurity for Remote Work](/blog/cyber-security-work-from-home)",
+      "[Strategic Planning for IT](/blog/ultimate-it-strategic-planning-guide)",
+      "[How To Write a Network Security Plan](/blog/network-security-plan)"
     ]
   },
   {
@@ -64,7 +64,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Source: Cloudflare"
+    "text": "Source: [Cloudflare](https://blog.cloudflare.com/ddos-attack-trends-for-2022-q1/)"
   },
   {
     "type": "h3",

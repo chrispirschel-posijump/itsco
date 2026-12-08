@@ -52,8 +52,8 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "Benefits of Remote Tech Support For Small Businesses",
-      "How To Reduce Costs With Our IT Outsourcing Strategy"
+      "[Benefits of Remote Tech Support For Small Businesses](/blog/benefits-of-remote-it-support)",
+      "[How To Reduce Costs With Our IT Outsourcing Strategy](/blog/ultimate-outsourcing-guide)"
     ]
   },
   {
