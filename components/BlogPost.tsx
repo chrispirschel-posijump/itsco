@@ -4,10 +4,11 @@ import Footer from '@/components/Footer'
 import BookingCTA from '@/components/BookingCTA'
 import CTAButton from '@/components/CTAButton'
 import CalculatorCTAButton from '@/components/CalculatorCTAButton'
-import { Fragment } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import ServiceCard from '@/components/ServiceCard'
 import { FadeUp } from '@/components/ScrollAnimations'
 import { type BlogPost as BlogPostMeta, relatedPosts } from '@/lib/blogPosts'
+import { type ServiceCta, serviceCtaFor } from '@/lib/blogServiceCtas'
 
 export type BlogBlock =
   | { type: 'h2' | 'h3' | 'p'; text: string }
@@ -205,24 +206,44 @@ function Hero({ post }: { post: BlogPostMeta }) {
   )
 }
 
-// Where the mid-article calculator box goes on calculatorCta posts: before
+// Where the mid-article box (calculator or service link) goes: before
 // the section heading closest to ~45% of the way through, skipping headings
 // that sit within 3 blocks of an existing callout so two boxes never stack.
-function calculatorCalloutIndex(article: readonly BlogBlock[]): number {
+function calculatorCalloutIndex(article: readonly BlogBlock[], levels: readonly string[] = ['h2']): number {
   const target = article.length * 0.45
   const callouts = article.flatMap((b, i) => (b.type === 'callout' ? [i] : []))
   const open = article
-    .map((b, i) => (b.type === 'h2' && i > 2 ? i : -1))
+    .map((b, i) => (levels.includes(b.type) && i > 2 ? i : -1))
     .filter((i) => i > 0 && !callouts.some((c) => Math.abs(c - i) <= 3))
   // Prefer headings that don't continue a numbered list ("8. ..."), so the box
   // never splits a sequence of tips.
   const unnumbered = open.filter((i) => {
     const b = article[i]
-    return !(b.type === 'h2' && /^\d+[.)]\s/.test(b.text) && !/^1[.)]\s/.test(b.text))
+    return !((b.type === 'h2' || b.type === 'h3') && /^\d+[.)]\s/.test(b.text) && !/^1[.)]\s/.test(b.text))
   })
   const candidates = unnumbered.length ? unnumbered : open
   if (candidates.length === 0) return Math.floor(article.length / 2)
   return candidates.reduce((best, i) => (Math.abs(i - target) < Math.abs(best - target) ? i : best))
+}
+
+// Service box placement. First choice: the same unnumbered heading rule as the
+// calculator box, if it lands in the middle 30% to 70% of the post. Second: any
+// h2/h3 near 45%, even inside a numbered list (an aside between tips reads
+// fine). Last: a break between two paragraphs (raleigh-industries has one
+// early h2 and long runs of paragraphs).
+function serviceCalloutIndex(article: readonly BlogBlock[]): number {
+  const n = article.length
+  const target = n * 0.45
+  const inRange = (i: number) => i >= n * 0.3 && i <= n * 0.7
+  const nearest = (ids: number[]) =>
+    ids.reduce((best, i) => (Math.abs(i - target) < Math.abs(best - target) ? i : best))
+  const first = calculatorCalloutIndex(article, ['h2', 'h3'])
+  if (inRange(first)) return first
+  const headings = article.flatMap((b, i) => ((b.type === 'h2' || b.type === 'h3') && i > 2 ? [i] : []))
+  if (headings.length && inRange(nearest(headings))) return nearest(headings)
+  const breaks = article.flatMap((b, i) => (i > 2 && b.type === 'p' && article[i - 1].type === 'p' ? [i] : []))
+  if (breaks.length && inRange(nearest(breaks))) return nearest(breaks)
+  return first
 }
 
 function CalculatorCallout() {
@@ -236,7 +257,30 @@ function CalculatorCallout() {
   )
 }
 
-function ArticleBody({ article, calcIndex }: { article: readonly BlogBlock[]; calcIndex?: number }) {
+// Mid-article next step for posts with no calculator box and no CTA callout
+// of their own: a link to the service the post is about (lib/blogServiceCtas).
+function ServiceCallout({ cta }: { cta: ServiceCta }) {
+  return (
+    <div className="my-8 rounded-2xl border-l-4 border-itsco-red bg-itsco-card p-6 md:p-7 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+      <p className="text-base md:text-lg text-itsco-dark leading-[1.7] mb-4">{cta.text}</p>
+      <CTAButton href={cta.href} label={cta.label} className="px-6 py-3 rounded-xl text-sm" />
+    </div>
+  )
+}
+
+function hasOwnCtaCallout(article: readonly BlogBlock[]): boolean {
+  return article.some((b) => b.type === 'callout' && !!b.cta)
+}
+
+function ArticleBody({
+  article,
+  midIndex,
+  midCallout,
+}: {
+  article: readonly BlogBlock[]
+  midIndex?: number
+  midCallout?: ReactNode
+}) {
   return (
     <section className="bg-itsco-paper">
       <div className="max-w-3xl mx-auto px-6 lg:px-12 py-16 md:py-20">
@@ -332,9 +376,9 @@ function ArticleBody({ article, calcIndex }: { article: readonly BlogBlock[]; ca
             </p>
           )
           })()
-          return i === calcIndex ? (
+          return i === midIndex && midCallout ? (
             <Fragment key={i}>
-              <CalculatorCallout />
+              {midCallout}
               {el}
             </Fragment>
           ) : (
@@ -431,7 +475,20 @@ export default function BlogPost({
         <Hero post={post} />
         <ArticleBody
           article={article}
-          calcIndex={post.calculatorCta ? calculatorCalloutIndex(article) : undefined}
+          midIndex={
+            post.calculatorCta
+              ? calculatorCalloutIndex(article)
+              : hasOwnCtaCallout(article)
+                ? undefined
+                : serviceCalloutIndex(article)
+          }
+          midCallout={
+            post.calculatorCta ? (
+              <CalculatorCallout />
+            ) : hasOwnCtaCallout(article) ? undefined : (
+              <ServiceCallout cta={serviceCtaFor(post.slug, post.category)} />
+            )
+          }
         />
         {post.calculatorCta ? <CalculatorTopicCTA /> : <TopicCTA category={post.category} />}
         <BookingCTA utmSuffix={`blog-${post.slug}-bottom`} />

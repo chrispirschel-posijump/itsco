@@ -12,7 +12,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "The aftermath of a cyber attack isn’t just limited to data loss; it can also tarnish reputations and lead to financial ruin. According to a report by Cybersecurity Ventures, cybercrime damages are expected to cost businesses $10.5 trillion annually by 2025, up from $3 trillion in 2015, a staggering figure that highlights the urgency of robust network security measures."
+    "text": "The aftermath of a cyber attack isn’t just limited to data loss; it can also tarnish reputations and lead to financial ruin. According to a report by Cybersecurity Ventures, cybercrime damages are expected to cost businesses [$10.5 trillion annually by 2025](https://www.globenewswire.com/news-release/2020/11/18/2129432/0/en/Cybercrime-To-Cost-The-World-10-5-Trillion-Annually-By-2025.html#:~:text=Every%20U.S.%20business%20is%20under%20cyberattack&text=18%2C%202020%20(GLOBE%20NEWSWIRE),%243%20trillion%20USD%20in%202015.), up from $3 trillion in 2015, a staggering figure that highlights the urgency of robust network security measures."
   },
   {
     "type": "p",
@@ -40,7 +40,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Get Protected"
+    "text": "[Get Protected](/raleigh-cyber-security-services)"
   },
   {
     "type": "h2",
@@ -73,7 +73,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Source: TechTarget"
+    "text": "Source: [TechTarget](https://www.techtarget.com/searchnetworking/definition/network-security)"
   },
   {
     "type": "p",
@@ -81,7 +81,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "A study by Varonis reveals that 41% of companies have more than 1,000 sensitive files open to every employee, emphasizing the need for data loss prevention measures."
+    "text": "A study by Varonis reveals that [41% of companies have more than 1,000 sensitive files](https://info.varonis.com/hubfs/2018%20Varonis%20Global%20Data%20Risk%20Report.pdf?hsLang=en) open to every employee, emphasizing the need for data loss prevention measures."
   },
   {
     "type": "p",
@@ -109,7 +109,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Streamline Your Operations"
+    "text": "[Streamline Your Operations](/managed-it-services-durham)"
   },
   {
     "type": "h2",
@@ -134,9 +134,9 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "How To Write a Network Security Plan",
-      "Benefits of Cyber Security Training",
-      "What You Need to Know About Data Encryption"
+      "[How To Write a Network Security Plan](/blog/network-security-plan)",
+      "[Benefits of Cyber Security Training](/blog/cyber-security-training-benefits)",
+      "[What You Need to Know About Data Encryption](/blog/encryption-benefits)"
     ]
   },
   {
@@ -153,7 +153,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Source: Research Gate"
+    "text": "Source: [Research Gate](https://www.researchgate.net/figure/Classification-of-network-security-threats_fig1_224771078)"
   },
   {
     "type": "p",
@@ -181,14 +181,14 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "With over 25 years of experience in the field, ITSco is well-positioned to manage these intricate challenges for you. As a Managed Service Provider, ITSco offers a comprehensive suite of services that help us protect your business as if it was our own."
+    "text": "With over 25 years of experience in the field, ITSco is well-positioned to manage these intricate challenges for you. As a [Managed Service Provide](/managed-it-services)r, ITSco offers a comprehensive suite of services that help us protect your business as if it was our own."
   },
   {
     "type": "ul",
     "items": [
-      "Raleigh",
-      "Charlotte",
-      "Durham"
+      "[Raleigh](/raleigh-cyber-security-services)",
+      "[Charlotte](/charlotte-cyber-security-services)",
+      "[Durham](/managed-it-services-durham)"
     ]
   },
   {
@@ -197,6 +197,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Trust ITSco to fortify your digital infrastructure against cyber threats; reach out to us for unparalleled network security solutions."
+    "text": "Trust ITSco to fortify your digital infrastructure against cyber threats; [reach out to us](/contact-us) for unparalleled network security solutions."
   }
 ] as const

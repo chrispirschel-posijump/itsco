@@ -101,6 +101,43 @@ export const CONTENT: CityServiceContent = {
       },
     ],
   },
+  faqHeading: {
+    eyebrow: 'FAQ',
+    headlineLead: "Charlotte managed IT services,",
+    headlineAccent: "answered.",
+  },
+  faqs: [
+    {
+      question: "What should a mid-size Charlotte company look for in a managed IT provider?",
+      answer: [
+        "Look for a provider that can do more than run the help desk: senior engineers for complex projects, security built into daily management, a service level agreement written around your business, and leadership who will plan with you. ITSco offers all of that, and 60% of our clients have been with us for five years or more.",
+      ],
+    },
+    {
+      question: "How much do managed IT services cost in Charlotte?",
+      answer: [
+        "Managed IT typically runs about $100 to $200 per user per month, with servers priced separately. Where you land depends on how much support your team needs and your security and compliance requirements. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate for your company in about two minutes.",
+      ],
+    },
+    {
+      question: "Can ITSco handle IT projects as well as day-to-day management?",
+      answer: [
+        "Yes. Beyond ongoing monitoring and support, ITSco's technical project managers and senior engineers deliver IT projects for Charlotte businesses, from cloud migrations to network upgrades, with the goal of finishing on time and within budget. Having one team handle both means projects are built with day-to-day support in mind.",
+      ],
+    },
+    {
+      question: "Does ITSco work with Charlotte companies that already have an IT team?",
+      answer: [
+        "Yes. With co-managed IT, your internal team keeps ownership of daily priorities while ITSco adds what's hard to staff in-house: 24/7 monitoring, security, after-hours coverage, and senior engineering for projects. Responsibilities are split in writing, so nothing falls between the two teams.",
+      ],
+    },
+    {
+      question: "What kinds of companies does ITSco manage IT for?",
+      answer: [
+        "ITSco's clients range from technology startups to large healthcare groups and regional banks, across industries including healthcare, financial services, legal, and manufacturing. That range matters for a growing Charlotte company: the same team can support you at 50 employees and at 500, including the compliance requirements that come with regulated industries.",
+      ],
+    },
+  ],
   citySlug: 'charlotte',
   bookingUtm: 'managed-it-charlotte-bottom',
 }

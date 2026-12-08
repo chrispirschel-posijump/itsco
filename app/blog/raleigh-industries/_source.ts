@@ -24,11 +24,11 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "As of 2023, Raleigh’s metro area population is 1,591,000, an increase of 2.84% over 2022."
+    "text": "As of 2023, [Raleigh’s metro area population](https://www.macrotrends.net/cities/23110/raleigh/population) is 1,591,000, an increase of 2.84% over 2022."
   },
   {
     "type": "p",
-    "text": "Source: Link"
+    "text": "Source: [Macrotrends](https://www.macrotrends.net/cities/23110/raleigh/population)"
   },
   {
     "type": "p",
@@ -36,7 +36,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "As part of the “Research Triangle” anchored by Raleigh, Durham, and Chapel Hill, Raleigh boasts a robust technology and research industry that propels innovation and economic growth throughout the region. Anchored by world-renowned universities such as North Carolina State University, Duke University, and the University of North Carolina, the region attracts top-notch talent, fosters groundbreaking discoveries, and provides fertile ground for entrepreneurship."
+    "text": "As part of the “Research Triangle” anchored by Raleigh, Durham, and Chapel Hill, Raleigh boasts a robust technology and research industry that propels innovation and economic growth throughout the region. Anchored by world-renowned universities such as [North Carolina State University](https://www.ncsu.edu/), [Duke University](https://duke.edu/), and the University of North Carolina, the region attracts top-notch talent, fosters groundbreaking discoveries, and provides fertile ground for entrepreneurship."
   },
   {
     "type": "p",
@@ -64,7 +64,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "The education sector stands as one of the biggest industries in Raleigh, driven by its prestigious universities and colleges. In addition to North Carolina State University, Duke University, and The University of North Carolina, the region houses numerous higher education institutions that attract students from across the world."
+    "text": "The education sector stands as one of the biggest industries in Raleigh, driven by its prestigious universities and colleges. In addition to North Carolina State University, Duke University, and [The University of North Carolina](https://www.unc.edu/), the region houses numerous higher education institutions that attract students from across the world."
   },
   {
     "type": "p",
@@ -81,12 +81,12 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "IT support",
-      "IT consulting",
-      "IT helpdesk",
-      "Network support",
-      "Cybersecurity",
-      "IT Outsourcing"
+      "[IT support](/it-support-raleigh)",
+      "[IT consulting](/raleigh-it-consulting)",
+      "[IT helpdesk](/raleigh-it-helpdesk)",
+      "[Network support](/raleigh-it-network-support)",
+      "[Cybersecurity](/raleigh-cyber-security-services)",
+      "[IT Outsourcing](/raleigh-it-outsourcing)"
     ]
   },
   {
@@ -95,11 +95,11 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "The Raleigh Convention Center hosts significant events, conferences, and trade shows, attracting visitors from all over the world."
+    "text": "The [Raleigh Convention Center](https://www.raleighconvention.com/) hosts significant events, conferences, and trade shows, attracting visitors from all over the world."
   },
   {
     "type": "p",
-    "text": "Entrepreneurial support organizations like Innovate Raleigh, The Council for Entrepreneurial Development (CED), and The Assembly provide startup resources and mentorship, fostering an environment conducive to innovation and business growth. The convergence of creativity, entrepreneurship, and supportive networks positions Raleigh as a hub for the creative industries, contributing to its economic vitality and cultural vibrancy."
+    "text": "Entrepreneurial support organizations like [Innovate Raleigh](https://www.innovateraleigh.com/), [The Council for Entrepreneurial Development (CED)](https://cednc.org/), and [The Assembly](https://www.theassemblync.com/) provide startup resources and mentorship, fostering an environment conducive to innovation and business growth. The convergence of creativity, entrepreneurship, and supportive networks positions Raleigh as a hub for the creative industries, contributing to its economic vitality and cultural vibrancy."
   },
   {
     "type": "h3",
@@ -115,6 +115,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Contact us today to learn how we can help you succeed as part of Raleigh’s top industries!"
+    "text": "[Contact us today](/contact-us) to learn how we can help you succeed as part of Raleigh’s top industries!"
   }
 ] as const

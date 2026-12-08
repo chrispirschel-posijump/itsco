@@ -1,0 +1,190 @@
+/* Basis of Estimate: hidden reference page. Brand colors come from the
+   @theme tokens in globals.css; the sourced/assumed pair is page-specific and
+   exists only to label figures in this document. */
+.root {
+  --ground: var(--color-itsco-paper);
+  --card: var(--color-itsco-card);
+  --raised: #FBF9F1;
+  --rule: #DDD6C4;
+  --rule-firm: #C9C2AF;
+  --ink: var(--color-itsco-dark);
+  --body: var(--color-itsco-body);
+  --mute: #7D766B;
+  --accent: var(--color-itsco-red);
+  --accent-tint: rgba(202, 60, 39, 0.09);
+  --sourced: #3E6E43;
+  --sourced-tint: rgba(62, 110, 67, 0.11);
+  --assumed: #8B6F1D;
+  --assumed-tint: rgba(139, 111, 29, 0.13);
+  --font-ui: var(--font-montserrat), 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-read: var(--font-source-serif), 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  background: var(--ground);
+  color: var(--body);
+  font-family: var(--font-read);
+  font-size: 16.5px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+
+.root :global(.wrap) {
+  max-width: 860px;
+  margin: 0 auto;
+  padding-inline: 20px;
+  padding-block: 128px 72px;
+}
+
+/* Masthead */
+.root :global(.masthead) { border-bottom: 2px solid var(--ink); padding-bottom: 26px; }
+.root :global(.kicker) {
+  font-family: var(--font-ui); font-size: 11px; font-weight: 800;
+  letter-spacing: 0.17em; text-transform: uppercase; color: var(--accent);
+  margin: 0 0 12px;
+}
+.root h1 {
+  font-family: var(--font-ui); font-weight: 800;
+  font-size: clamp(30px, 5.2vw, 46px); line-height: 1.06;
+  letter-spacing: -0.022em; color: var(--ink);
+  margin: 0 0 16px; text-wrap: balance;
+}
+.root :global(.standfirst) { font-size: 17px; max-width: 62ch; margin: 0; color: var(--body); }
+.root :global(.facts) {
+  display: flex; flex-wrap: wrap; gap: 8px 26px; margin-top: 22px;
+  font-family: var(--font-ui); font-size: 12px; color: var(--mute);
+}
+.root :global(.facts) b { color: var(--ink); font-weight: 600; }
+
+/* Premise */
+.root :global(.premise) {
+  background: var(--card); border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 10px 10px 0; padding: 20px 24px; margin-top: 34px;
+}
+.root :global(.premise) p { margin: 0 0 12px; max-width: 64ch; }
+.root :global(.premise) p:last-child { margin-bottom: 0; }
+
+/* Legend + filter */
+.root :global(.legend) {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  margin: 34px 0 0; padding: 16px 20px;
+  background: var(--raised); border: 1px solid var(--rule); border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(17, 17, 17, 0.04);
+}
+.root :global(.legend-label) {
+  font-family: var(--font-ui); font-size: 11px; font-weight: 800;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--mute);
+  margin-right: 2px;
+}
+.root :global(.filter) {
+  font-family: var(--font-ui); font-size: 12px; font-weight: 600;
+  padding: 6px 13px; border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--body);
+  border: 1px solid var(--rule-firm);
+  transition: transform 150ms ease-out;
+}
+.root :global(.filter):hover { border-color: var(--ink); color: var(--ink); }
+.root :global(.filter):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.root :global(.filter):active { transform: scale(0.97); }
+.root :global(.filter)[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.root :global(.filter-note) { font-family: var(--font-ui); font-size: 12px; color: var(--mute); margin-left: auto; }
+
+/* Tags */
+.root :global(.tag) {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-family: var(--font-ui); font-size: 10px; font-weight: 800;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 4px; white-space: nowrap;
+  vertical-align: middle;
+}
+.root :global(.tag)::before { content: ''; width: 6px; height: 6px; border-radius: 50%; }
+.root :global(.tag-sourced) { background: var(--sourced-tint); color: var(--sourced); }
+.root :global(.tag-sourced)::before { background: var(--sourced); }
+.root :global(.tag-assumed) { background: var(--assumed-tint); color: var(--assumed); }
+.root :global(.tag-assumed)::before { background: var(--assumed); }
+
+/* Sections */
+.root section { margin-top: 54px; scroll-margin-top: 96px; }
+.root :global(.sec-head) { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 6px; }
+.root :global(.sec-num) {
+  font-family: var(--font-mono); font-size: 12px; font-weight: 600;
+  color: var(--mute); letter-spacing: 0.04em;
+}
+.root h2 {
+  font-family: var(--font-ui); font-weight: 800; font-size: 25px;
+  letter-spacing: -0.015em; color: var(--ink); margin: 0; line-height: 1.18;
+}
+.root :global(.sec-intro) { max-width: 64ch; margin: 10px 0 24px; }
+.root h3 {
+  font-family: var(--font-ui); font-weight: 600; font-size: 16px;
+  color: var(--ink); margin: 30px 0 10px; letter-spacing: -0.005em;
+}
+
+/* Tables */
+.root :global(.scroller) { overflow-x: auto; margin: 18px 0; }
+.root table { width: 100%; border-collapse: collapse; font-family: var(--font-ui); font-size: 13.5px; }
+.root th {
+  text-align: left; font-weight: 800; font-size: 10.5px; letter-spacing: 0.11em;
+  text-transform: uppercase; color: var(--mute);
+  padding: 0 14px 9px 0; border-bottom: 1px solid var(--rule-firm); white-space: nowrap;
+}
+.root td { padding: 12px 14px 12px 0; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--body); }
+.root tr:last-child td { border-bottom: none; }
+.root td:global(.const) { font-family: var(--font-mono); font-size: 12.5px; color: var(--ink); white-space: nowrap; }
+.root td:global(.val) { font-family: var(--font-mono); font-size: 12.5px; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.root td:global(.note) { min-width: 24ch; }
+.root :global(.dim) { opacity: 0.22; }
+.root tr, .root :global(.source) { transition: opacity 200ms ease-out; }
+
+/* Source block */
+.root :global(.source) {
+  background: var(--raised); border: 1px solid var(--rule);
+  border-left: 3px solid var(--sourced); border-radius: 0 8px 8px 0;
+  padding: 15px 18px; margin: 16px 0; font-size: 14.5px;
+}
+.root :global(.source.is-assumed) { border-left-color: var(--assumed); }
+.root :global(.source) p { margin: 0 0 8px; }
+.root :global(.source) p:last-child { margin-bottom: 0; }
+.root :global(.source) a { word-break: break-word; }
+
+.root :global(.formula) {
+  font-family: var(--font-mono); font-size: 13px; color: var(--ink);
+  background: var(--card); border: 1px solid var(--rule);
+  border-radius: 8px; padding: 13px 16px; margin: 16px 0;
+  overflow-x: auto; white-space: pre;
+}
+
+.root p { max-width: 64ch; }
+.root strong { color: var(--ink); font-weight: 600; }
+.root a { color: var(--accent); text-underline-offset: 2px; }
+.root a:hover { color: var(--color-itsco-red-dark); }
+.root a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+.root a:active { opacity: 0.8; }
+.root ul { max-width: 64ch; padding-left: 20px; list-style: disc; }
+.root li { margin-bottom: 7px; }
+
+.root :global(.checklist) { list-style: none; padding: 0; max-width: 64ch; }
+.root :global(.checklist) li {
+  display: flex; gap: 11px; align-items: flex-start;
+  padding: 11px 0; border-bottom: 1px solid var(--rule); margin: 0;
+}
+.root :global(.checklist) li:last-child { border-bottom: none; }
+.root :global(.checklist) li::before {
+  content: ''; flex-shrink: 0; width: 15px; height: 15px; margin-top: 5px;
+  border: 1.5px solid var(--rule-firm); border-radius: 3px;
+}
+
+.root :global(.doc-footer) {
+  margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--rule);
+  font-family: var(--font-ui); font-size: 12px; color: var(--mute);
+}
+.root :global(.doc-footer) p { max-width: 64ch; margin: 0 0 7px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .root * { transition: none !important; }
+}
+
+@media (max-width: 560px) {
+  .root :global(.filter-note) { margin-left: 0; width: 100%; }
+  .root h2 { font-size: 21px; }
+}
