@@ -369,6 +369,26 @@ const redirects = [
     permanent:   true,
     // Note: 1 click — form intent → contact page.
   },
+  // Dec 2026: paths returning 404 that GA4 shows real visitors reaching
+  // (Sep 7 to Dec 6: /contact 22 users; the two /about paths 11 each).
+  // /CONTACT-US (1 user) is deliberately NOT redirected: Next.js matches
+  // redirect sources case-insensitively, so it would also catch /contact-us
+  // and loop.
+  {
+    source:      '/contact',
+    destination: '/contact-us',
+    permanent:   true,
+  },
+  {
+    source:      '/managed-it-services-durham/about',
+    destination: '/about-us',
+    permanent:   true,
+  },
+  {
+    source:      '/managed-it-services-raleigh/about',
+    destination: '/about-us',
+    permanent:   true,
+  },
 
   // ── 4. WORDPRESS PDF PATH PRESERVATION ───────────────────────────────────
   // Search Console shows these legacy /wp-content/uploads/ PDF URLs still

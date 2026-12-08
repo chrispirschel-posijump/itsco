@@ -4,10 +4,11 @@ import Footer from '@/components/Footer'
 import BookingCTA from '@/components/BookingCTA'
 import CTAButton from '@/components/CTAButton'
 import CalculatorCTAButton from '@/components/CalculatorCTAButton'
-import { Fragment } from 'react'
+import { Fragment, type ReactNode } from 'react'
 import ServiceCard from '@/components/ServiceCard'
 import { FadeUp } from '@/components/ScrollAnimations'
 import { type BlogPost as BlogPostMeta, relatedPosts } from '@/lib/blogPosts'
+import { type ServiceCta, serviceCtaFor } from '@/lib/blogServiceCtas'
 
 export type BlogBlock =
   | { type: 'h2' | 'h3' | 'p'; text: string }
@@ -205,7 +206,7 @@ function Hero({ post }: { post: BlogPostMeta }) {
   )
 }
 
-// Where the mid-article calculator box goes on calculatorCta posts: before
+// Where the mid-article box (calculator or service link) goes: before
 // the section heading closest to ~45% of the way through, skipping headings
 // that sit within 3 blocks of an existing callout so two boxes never stack.
 function calculatorCalloutIndex(article: readonly BlogBlock[]): number {
@@ -236,7 +237,30 @@ function CalculatorCallout() {
   )
 }
 
-function ArticleBody({ article, calcIndex }: { article: readonly BlogBlock[]; calcIndex?: number }) {
+// Mid-article next step for posts with no calculator box and no CTA callout
+// of their own: a link to the service the post is about (lib/blogServiceCtas).
+function ServiceCallout({ cta }: { cta: ServiceCta }) {
+  return (
+    <div className="my-8 rounded-2xl border-l-4 border-itsco-red bg-itsco-card p-6 md:p-7 shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+      <p className="text-base md:text-lg text-itsco-dark leading-[1.7] mb-4">{cta.text}</p>
+      <CTAButton href={cta.href} label={cta.label} className="px-6 py-3 rounded-xl text-sm" />
+    </div>
+  )
+}
+
+function hasOwnCtaCallout(article: readonly BlogBlock[]): boolean {
+  return article.some((b) => b.type === 'callout' && !!b.cta)
+}
+
+function ArticleBody({
+  article,
+  midIndex,
+  midCallout,
+}: {
+  article: readonly BlogBlock[]
+  midIndex?: number
+  midCallout?: ReactNode
+}) {
   return (
     <section className="bg-itsco-paper">
       <div className="max-w-3xl mx-auto px-6 lg:px-12 py-16 md:py-20">
@@ -332,9 +356,9 @@ function ArticleBody({ article, calcIndex }: { article: readonly BlogBlock[]; ca
             </p>
           )
           })()
-          return i === calcIndex ? (
+          return i === midIndex && midCallout ? (
             <Fragment key={i}>
-              <CalculatorCallout />
+              {midCallout}
               {el}
             </Fragment>
           ) : (
@@ -431,7 +455,16 @@ export default function BlogPost({
         <Hero post={post} />
         <ArticleBody
           article={article}
-          calcIndex={post.calculatorCta ? calculatorCalloutIndex(article) : undefined}
+          midIndex={
+            post.calculatorCta || !hasOwnCtaCallout(article) ? calculatorCalloutIndex(article) : undefined
+          }
+          midCallout={
+            post.calculatorCta ? (
+              <CalculatorCallout />
+            ) : hasOwnCtaCallout(article) ? undefined : (
+              <ServiceCallout cta={serviceCtaFor(post.slug, post.category)} />
+            )
+          }
         />
         {post.calculatorCta ? <CalculatorTopicCTA /> : <TopicCTA category={post.category} />}
         <BookingCTA utmSuffix={`blog-${post.slug}-bottom`} />
