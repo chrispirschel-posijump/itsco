@@ -60,7 +60,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "However, in 2022, the top origin country switched from China to the US and its use in ransomware decreased by 52%. That means DDoS attacks are now more likely to be a form of cyber vandalism and more likely to affect Americans. So, it’s more important than ever for you to be aware of them."
+    "text": "However, in 2022, the top origin country switched from China to the US and its use in ransomware [decreased by 52%](https://blog.cloudflare.com/ddos-attack-trends-for-2022-q1/). That means DDoS attacks are now more likely to be a form of cyber vandalism and more likely to affect Americans. So, it’s more important than ever for you to be aware of them."
   },
   {
     "type": "p",
@@ -112,7 +112,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Your people are your most vulnerable information assets – and also your most important line of defense. Sanford University researchers suggest that 88% of cyber breaches were caused by human error (commonly involving phishing or social engineering schemes) that could have been prevented. Cyber vandalism is no exception. That’s why it’s important to provide comprehensive and ongoing cyber training to every worker."
+    "text": "Your people are your most vulnerable information assets – and also your most important line of defense. Sanford University researchers suggest that [88% of cyber breaches](https://blog.knowbe4.com/88-percent-of-data-breaches-are-caused-by-human-error) were caused by human error (commonly involving phishing or social engineering schemes) that could have been prevented. Cyber vandalism is no exception. That’s why it’s important to provide comprehensive and ongoing cyber training to every worker."
   },
   {
     "type": "h3",
@@ -152,7 +152,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "The importance of a network security plan cannot be overstated. These plans help mitigate risks and prevent attacks. At the same time, it’s also important for you to not be caught off guard if an attack does occur. A comprehensive disaster recovery and business continuity plan will lessen a vandal’s damage and get you back up and running more quickly, if they happen to enact a successful attack."
+    "text": "The importance of a [network security plan](/blog/network-security-plan) cannot be overstated. These plans help mitigate risks and prevent attacks. At the same time, it’s also important for you to not be caught off guard if an attack does occur. A comprehensive disaster recovery and business continuity plan will lessen a vandal’s damage and get you back up and running more quickly, if they happen to enact a successful attack."
   },
   {
     "type": "h3",
@@ -164,7 +164,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "The tips highlighted here can help you improve your defense against cyber vandals. However, you can make your defenses even stronger with a trusted managed IT services partner that prioritizes cybersecurity, and has the experience and expertise you need to get the job done."
+    "text": "The tips highlighted here can help you improve your defense against cyber vandals. However, you can make your defenses even stronger with a [trusted managed IT services partner](/managed-it-services) that prioritizes cybersecurity, and has the experience and expertise you need to get the job done."
   },
   {
     "type": "p",
@@ -172,6 +172,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Learn more about ITSco’s reliable cybersecurity services and book a consultation with our trusted and trustworthy professionals."
+    "text": "Learn more about ITSco’s [reliable cybersecurity services](/cybersecurity) and [book a consultation](/contact-us) with our trusted and trustworthy professionals."
   }
 ] as const

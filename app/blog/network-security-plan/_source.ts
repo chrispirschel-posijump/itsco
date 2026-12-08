@@ -12,7 +12,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Studies have found that 50% of SMBs have experienced a website breach and 40% are reporting a range of attacks occurring on a monthly basis. It’s clear that no business can ignore this threat and that a proactive response is needed."
+    "text": "[Studies have found that 50% of SMBs](https://www.prnewswire.com/news-releases/study-finds-50-of-smbs-have-experienced-a-website-breach-and-40-are-being-attacked-monthly-301233815.html) have experienced a website breach and 40% are reporting a range of attacks occurring on a monthly basis. It’s clear that no business can ignore this threat and that a proactive response is needed."
   },
   {
     "type": "p",
@@ -132,7 +132,7 @@ export const ARTICLE = [
     "type": "ul",
     "items": [
       "Organize Teams",
-      "Create PlansCrisis management",
+      "Create Plans: Crisis management",
       "Communications",
       "Business unit plans",
       "Manual work-around procedures",
@@ -157,7 +157,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "A 2021 study revealed that 52% of small businesses experienced a cyberattack in the previous year. This illustrates the ever-increasing importance of developing continuous and long term security strategies."
+    "text": "A [2021 study](https://newsroom.ibm.com/2022-07-27-IBM-Report-Consumers-Pay-the-Price-as-Data-Breach-Costs-Reach-All-Time-High) revealed that 52% of small businesses experienced a cyberattack in the previous year. This illustrates the ever-increasing importance of developing continuous and long term security strategies."
   },
   {
     "type": "p",
@@ -195,6 +195,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Book a free consultation with ITSco, and start your journey towards a more secure network today!"
+    "text": "[Book a free consultation](/contact-us) with ITSco, and start your journey towards a more secure network today!"
   }
 ] as const

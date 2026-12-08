@@ -32,7 +32,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "And its significance in the marketplace? Well, by 2027, we’re looking at a market that’s worth over $10 billion, as per Cybercrime Magazine."
+    "text": "And its significance in the marketplace? Well, [by 2027, we’re looking at a market that’s worth over $10 billion](https://cybersecurityventures.com/security-awareness-training-market-to-hit-10-billion-annually-by-2027/), as per Cybercrime Magazine."
   },
   {
     "type": "p",
@@ -54,7 +54,7 @@ export const ARTICLE = [
     "type": "ul",
     "items": [
       "Increased Watchfulness Online: The true essence of security awareness training lies in its core objective: to cultivate an enhanced sense of digital vigilance within your team. This positions them to adeptly identify and avoid looming threats.By instilling a security-centric perspective, your team is naturally predisposed to exercise caution and discernment, especially when handling delicate data or encountering dubious online activities in their professional roles.",
-      "Reduced Human Error: It’s a startling fact that 88% of data breaches and cyber events stem from human oversight. Security awareness training directly confronts this challenge, educating staff about common missteps and hazards, and teaching them to recognize and avoid phishing attempts, and unintentionally disclosing confidential data."
+      "Reduced Human Error: It’s a startling fact that [88% of data breaches and cyber events stem from human oversight](https://thefintechtimes.com/88-of-cloud-breaches-are-due-to-human-error-heres-how-to-avoid-data-breaches/). Security awareness training directly confronts this challenge, educating staff about common missteps and hazards, and teaching them to recognize and avoid phishing attempts, and unintentionally disclosing confidential data."
     ]
   },
   {
@@ -67,7 +67,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Contact Us"
+    "text": "[Contact Us](/contact-us)"
   },
   {
     "type": "ul",
@@ -75,15 +75,15 @@ export const ARTICLE = [
       "Enhanced Cybersecurity Culture: Initiatives in security training sow the seeds of a cybersecurity ethos within your enterprise, integrating security measures into the very fabric of your organizational culture. Employees grasp the collective duty of shielding critical assets, resulting in a unified defense of their organization’s data and reputation.",
       "Reduces Internal Risks: Internal threats, whether intentional or inadvertent, can inflict significant damage. Security awareness training teaches your staff about these potential perils and their repercussions, nurturing a sense of teamwork and transparency across the orgnization.",
       "Flexible Defense Approach: The digital threat landscape is in constant flux. Hence, it’s paramount for enterprises to stay abreast of the latest attack vectors and defense mechanisms. Security awareness training offers agile and evolving modules that address evolving threats, ensuring participants are equipped with the most current and pertinent insights.",
-      "Managed IT Services",
+      "[Managed IT Services](/managed-it-services-raleigh)",
       "Cybersecurity",
-      "IT Helpdesk",
-      "IT Outsourcing",
+      "[IT Helpdesk](/raleigh-it-helpdesk)",
+      "[IT Outsourcing](/raleigh-it-outsourcing)",
       "Compliance and Regulatory Adherence: A multitude of sectors are bound by rigorous data protection mandates – including mandated security awareness training. This training can help assure that your workforce is thoroughly apprised of compliance regulations that are applicable to your business, reducing the likelihood of regulatory infractions and the ensuing legal ramifications.",
-      "Empowered Remote Workforce: Given the ascendancy of remote work, with 28% of the workforce embracing a hybrid model, the number of potential cyber attack vectors has broadened considerably. Security awareness training guides employees on ways to fortify their personal networks and devices, reducing the vulnerabilities intrinsic to remote work settings.",
+      "Empowered Remote Workforce: Given the ascendancy of remote work, with [28% of the workforce embracing a hybrid model](https://www.forbes.com/sites/joemckendrick/2022/12/28/hybrid-work-is-now-the-norm-for-the-year-aheadand-beyond/), the number of potential cyber attack vectors has broadened considerably. Security awareness training guides employees on ways to fortify their personal networks and devices, reducing the vulnerabilities intrinsic to remote work settings.",
       "Incident Response Readiness: In the face of a cyber attack, a swift and adept response can make all the difference. Security awareness training includes modules on incident response, training employees to swiftly identify and react proactively to potential security breaches, minimizing operational disruptions and potential losses.",
-      "What Is Cyber Vandalism & How Can You Avoid Becoming a Victim?",
-      "5 Tips for Improving Cybersecurity for Remote Work"
+      "[What Is Cyber Vandalism & How Can You Avoid Becoming a Victim?](/blog/what-is-cyber-vandalism)",
+      "[5 Tips for Improving Cybersecurity for Remote Work](/blog/cyber-security-work-from-home)"
     ]
   },
   {
@@ -104,6 +104,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Discover the effectiveness of security awareness training – and discuss your unique needs with us today by booking a free consultation."
+    "text": "Discover the effectiveness of security awareness training – and [discuss your unique needs with us today by booking a free consultation.](/contact-us)"
   }
 ] as const

@@ -12,11 +12,11 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Cloud computing’s success is reflected in its wide-spread adoption among businesses across a wide-range of industries: the cloud market is set to be worth over $1 trillion in the coming decade. Based on findings from CloudSecureTech, majority of IT professionals advocate for cloud-based disaster recovery solutions."
+    "text": "Cloud computing’s success is reflected in its wide-spread adoption among businesses across a wide-range of industries: the cloud market is set to be worth over [$1 trillion in the coming decade](https://www.fortunebusinessinsights.com/cloud-computing-market-102697). Based on [findings from CloudSecureTech](https://www.cloudsecuretech.com/majority-professionals-support-cloud-disaster-recovery/), majority of IT professionals advocate for cloud-based disaster recovery solutions."
   },
   {
     "type": "p",
-    "text": "The turnkey nature of cloud computing alone was found to have cut consulting costs by an average of 40% compared to on-premises deployments in one examination of over 70 studies comparing cloud and on-premise deployments."
+    "text": "The turnkey nature of cloud computing alone was found to have cut consulting costs by an average of 40% compared to on-premises deployments in one examination of over [70 studies comparing](https://www.forbes.com/sites/forbestechcouncil/2021/01/28/the-roi-of-the-cloud/) cloud and on-premise deployments."
   },
   {
     "type": "p",
@@ -149,10 +149,6 @@ export const ARTICLE = [
     "text": "Perhaps the most common use of an on-premise cloud, is as part of a hybrid cloud solution – where clients subscribing to other cloud services (public or private) may keep some specific infrastructure or data housed on-site for very particular reasons."
   },
   {
-    "type": "p",
-    "text": "Credit: Freepik"
-  },
-  {
     "type": "h3",
     "text": "Cloud Computing Deployment Services"
   },
@@ -248,7 +244,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "About 20% of organizations are apprehensive about initial implementation costs of cloud-based infrastructure. But the upfront costs are an investment that can yield an impressive ROI."
+    "text": "About [20% of organizations](https://www.salesforce.com/products/platform/best-practices/benefits-of-cloud-computing/) are apprehensive about initial implementation costs of cloud-based infrastructure. But the upfront costs are an investment that can yield an impressive ROI."
   },
   {
     "type": "p",
@@ -277,10 +273,6 @@ export const ARTICLE = [
   {
     "type": "p",
     "text": "As described above, there are a wide variety of configurations and a number of managed services options that you can choose from so that your cloud environment is uniquely tailored to meet your evolving business needs."
-  },
-  {
-    "type": "p",
-    "text": "Credit: Freepik"
   },
   {
     "type": "h3",
@@ -328,7 +320,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Considering that more than half of all security breaches featured active hacking and took months to discover, businesses need all the sophisticated cybersecurity help they can get – help that is much easier to access in a partnership with the best cloud providers and managed services partners (MSPs)."
+    "text": "Considering that [more than half of all security breaches featured active hacking and took months to discover,](https://www.verizon.com/business/resources/reports/2019-data-breach-investigations-report.pdf) businesses need all the sophisticated cybersecurity help they can get – help that is much easier to access in a partnership with the best cloud providers and managed services partners (MSPs)."
   },
   {
     "type": "p",
@@ -341,9 +333,9 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "5 Benefits of Infrastructure Outsourcing",
-      "Benefits of Remote Tech Support for Small Businesses",
-      "How to Reduce Technology Costs with IT Cost Reduction"
+      "[5 Benefits of Infrastructure Outsourcing](/blog/infrastructure-outsource)",
+      "[Benefits of Remote Tech Support for Small Businesses](/blog/benefits-of-remote-it-support)",
+      "[How to Reduce Technology Costs with IT Cost Reduction](/blog/it-cost-reduction)"
     ]
   },
   {
@@ -371,6 +363,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "To experience the best of what the cloud has to offer, get in touch with us by booking a free consultation today."
+    "text": "To experience the best of what the cloud has to offer, get in touch with us by booking a [free consultation](/contact-us) today."
   }
 ] as const

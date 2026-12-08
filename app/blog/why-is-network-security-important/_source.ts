@@ -12,7 +12,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "In an increasingly interconnected digital landscape, the importance of network security cannot be over emphasized. While businesses of all sizes are constantly at risk of cyber attack, it has been shown that small businesses often face more social engineering attacks (like phishing) than big companies do—about 350% more, underscoring the importance of taylored digital defenses for businesses of every size."
+    "text": "In an increasingly interconnected digital landscape, the importance of network security cannot be over emphasized. While businesses of all sizes are constantly at risk of cyber attack, it has been shown that small businesses often face more social engineering attacks (like phishing) than big companies do—[about 350% more](https://www.cloudsecuretech.com/smb-cybersecurity-guide), underscoring the importance of taylored digital defenses for businesses of every size."
   },
   {
     "type": "p",
@@ -28,7 +28,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Every online business, regardless of size or industry, is a potential target for cybercriminals. The Verizon 2020 Data Breach Investigations Report indicates that 28% of breaches involved small businesses, debunking the myth that smaller entities are not on hackers’ radars."
+    "text": "Every online business, regardless of size or industry, is a potential target for cybercriminals. The Verizon 2020 Data Breach Investigations Report indicates that [28% of breaches involved small businesses](https://www.verizon.com/business/resources/reports/2020-data-breach-investigations-report.pdf), debunking the myth that smaller entities are not on hackers’ radars."
   },
   {
     "type": "p",
@@ -60,7 +60,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "According to a report by IBM, the average cost of a data breach in 2020 was $3.86 million, proof of the devastating impact of compromised data integrity. This statistic highlights the paramount importance of network security in safeguarding sensitive information from unauthorized access, ensuring that your business’s digital assets remain confidential, available and secure."
+    "text": "According to a report by IBM, [the average cost of a data breach in 2020 was $3.86 million](https://www.ibm.com/reports/data-breach), proof of the devastating impact of compromised data integrity. This statistic highlights the paramount importance of network security in safeguarding sensitive information from unauthorized access, ensuring that your business’s digital assets remain confidential, available and secure."
   },
   {
     "type": "p",
@@ -105,9 +105,9 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "The Top 7 Network Security Vulnerabilities to Avoid",
-      "15 Different Types of Network Security Defence Measures You Should Know About",
-      "6 BYOD Risks and Issues and How to Manage Them"
+      "[The Top 7 Network Security Vulnerabilities to Avoid](/blog/network-security-threats-and-vulnerabilities)",
+      "[15 Different Types of Network Security Defence Measures You Should Know About](/blog/types-of-network-security)",
+      "[6 BYOD Risks and Issues and How to Manage Them](/blog/risks-of-byod)"
     ]
   },
   {
@@ -217,8 +217,8 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "Raleigh",
-      "Charlotte"
+      "[Raleigh](/raleigh-cyber-security-services)",
+      "[Charlotte](/charlotte-cyber-security-services)"
     ]
   },
   {
@@ -227,6 +227,6 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "With ITSco, you have a partner who values your business – and its network security – as much as you do. Contact us today!"
+    "text": "With ITSco, you have a partner who values your business – and its network security – as much as you do. [Contact us today](/contact-us)!"
   }
 ] as const

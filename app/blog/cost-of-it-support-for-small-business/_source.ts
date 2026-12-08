@@ -12,7 +12,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "The current trend is definitely in the direction of outsourcing. And, according to the 2019 Clutch BPO survey, 24% of small businesses cite increasing efficiency as their primary reason for making this choice. But as it always is with running an SMB, comparing the real costs of both choices needs to be an important part of the decision-making process."
+    "text": "The current trend is definitely in the direction of outsourcing. And, according to the [2019 Clutch BPO survey](https://clutch.co/bpo/virtual-assistants/resources/small-business-outsourcing-statistics), 24% of small businesses cite increasing efficiency as their primary reason for making this choice. But as it always is with running an SMB, comparing the real costs of both choices needs to be an important part of the decision-making process."
   },
   {
     "type": "p",
@@ -58,11 +58,11 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Comparing the Average Cost of IT Support for Small BusinessThe cost of IT support for small businesses provided by a managed services vendor typically averages between $1500 and $3500 per month and depends on many factors. Of course, the costs can also be higher or lower than that, depending on specific circumstances (some of which are described below)."
+    "text": "Comparing the Average Cost of IT Support for Small Business: The cost of IT support for small businesses provided by a managed services vendor typically averages between $1500 and $3500 per month and depends on many factors. Of course, the costs can also be higher or lower than that, depending on specific circumstances (some of which are described below)."
   },
   {
     "type": "p",
-    "text": "The cost of staffing an in-house IT department is generally higher than this, with the average cost of a single in-house IT specialist, starting at $46,000 USD per year (unloaded)."
+    "text": "The cost of staffing an in-house IT department is generally higher than this, with the average [cost of a single in-house IT specialist](https://fbc.ca/blog/factors-determine-cost-small-business-it-systems/#:~:text=In%2Dhouse%20IT%20specialists%20are,as%20the%20company's%20needs%20grow.), starting at $46,000 USD per year (unloaded)."
   },
   {
     "type": "p",
@@ -90,7 +90,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Based on CloudSecureTech’s guide of MSP pricing models, there are no added costs for benefits or vacation or sick time – and no need to worry about business continuity in your IT department, as that is all taken care of by your provider."
+    "text": "Based on [CloudSecureTech’s guide of MSP pricing](https://www.cloudsecuretech.com/managed-it-services-pricing/) models, there are no added costs for benefits or vacation or sick time – and no need to worry about business continuity in your IT department, as that is all taken care of by your provider."
   },
   {
     "type": "h3",
@@ -207,30 +207,30 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "IT Support in Greensboro",
-      "IT Support in Winston-Salem",
-      "IT Support in Hillsborough",
-      "IT Support in Garner",
-      "IT Support in Cary",
+      "[IT Support in Greensboro](/it-support-greensboro)",
+      "[IT Support in Winston-Salem](/winston-salem-tech-it-support)",
+      "[IT Support in Hillsborough](/managed-it-services-hillsborough)",
+      "[IT Support in Garner](/it-support-garner)",
+      "[IT Support in Cary](/managed-it-services-cary)",
       "IT Support in Butner",
       "IT Support in Bathesda",
-      "IT Support in Apex",
+      "[IT Support in Apex](/managed-it-services-apex)",
       "IT Support in Morrisville",
-      "IT Support in Fayetteville",
+      "[IT Support in Fayetteville](/managed-it-services-fayetteville)",
       "IT Support in Graham",
       "IT Support in Mebane",
       "IT Support in Erwin",
-      "IT Support in Knightdale",
-      "IT Support in Burlington",
-      "IT Support in Chapel Hill",
-      "IT Support in Durham",
-      "IT Support in Raleigh",
-      "IT Support in Charlotte",
-      "IT Support in Rocky Mount"
+      "[IT Support in Knightdale](/it-company-in-knightdale)",
+      "[IT Support in Burlington](/managed-it-services-burlington)",
+      "[IT Support in Chapel Hill](/managed-it-services-chapel-hill)",
+      "[IT Support in Durham](/it-support-durham)",
+      "[IT Support in Raleigh](/it-support-raleigh)",
+      "[IT Support in Charlotte](/it-support-charlotte)",
+      "[IT Support in Rocky Mount](/it-support-rocky-mount)"
     ]
   },
   {
     "type": "p",
-    "text": "Book your free consultation with ITSco today to find out more about how our affordable small business IT support pricing can help your business thrive."
+    "text": "[Book your free consultation](/contact-us) with ITSco today to find out more about how our affordable small business IT support pricing can help your business thrive."
   }
 ] as const
