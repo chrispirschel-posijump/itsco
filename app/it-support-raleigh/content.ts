@@ -119,6 +119,43 @@ export const CONTENT: CityServiceContent = {
       },
     ],
   },
+  faqHeading: {
+    eyebrow: 'FAQ',
+    headlineLead: "Raleigh IT support,",
+    headlineAccent: "answered.",
+  },
+  faqs: [
+    {
+      question: "What should a 100-person company in Raleigh expect from an IT support provider?",
+      answer: [
+        "At that size, expect remote and on-site support under a written service level agreement, 24/7 monitoring, security built into daily support, and someone who fixes root causes instead of resetting the same problem. You should also get predictable monthly pricing and direct access to senior people, which ITSco provides through CEO Mike Savino and CTO Greg Wassil.",
+      ],
+    },
+    {
+      question: "Does ITSco offer on-site IT support in Raleigh?",
+      answer: [
+        "Yes. ITSco has a Raleigh office at 8480 Honeycutt Road, and our support packages include both remote and on-site options, governed by a service level agreement customized to your business. Most issues are resolved remotely and quickly, and an engineer comes on-site when a problem needs hands-on work.",
+      ],
+    },
+    {
+      question: "Why do the same IT problems keep coming back?",
+      answer: [
+        "Recurring problems usually mean the symptom gets fixed while the cause stays: an aging device, a misconfigured network, a missed update. ITSco's Raleigh engineers look for the root cause and fix that, then use monitoring and maintenance to keep it from returning. Fewer repeat tickets means less lost time for your staff.",
+      ],
+    },
+    {
+      question: "How is IT support priced at ITSco?",
+      answer: [
+        "ITSco offers simplified monthly pricing based on the number of devices and users you need supported, so your IT budget is predictable. Special projects are available at hourly rates or quoted separately. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate for your company in about two minutes.",
+      ],
+    },
+    {
+      question: "What devices and platforms does ITSco support?",
+      answer: [
+        "ITSco supports almost any computing platform or device a business uses, from desktops, laptops, and servers to managed cloud services and mobile device management. If your team also needs dedicated help desk coverage, see our [Raleigh IT help desk](/raleigh-it-helpdesk) service, which handles day-to-day user requests.",
+      ],
+    },
+  ],
   citySlug: 'raleigh',
   bookingUtm: 'it-support-raleigh-bottom',
 }

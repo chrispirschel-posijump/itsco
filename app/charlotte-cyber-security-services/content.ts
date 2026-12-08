@@ -100,6 +100,43 @@ export const CONTENT: CityServiceContent = {
       },
     ],
   },
+  faqHeading: {
+    eyebrow: 'FAQ',
+    headlineLead: "Charlotte cybersecurity,",
+    headlineAccent: "answered.",
+  },
+  faqs: [
+    {
+      question: "Where should a Charlotte business start with cybersecurity?",
+      answer: [
+        "Start with the basics that stop most attacks. [CISA recommends](https://www.cisa.gov/secure-our-world) four steps: use strong, unique passwords with a password manager, turn on multi-factor authentication, teach people to recognize and report phishing, and keep software updated. Then get an assessment of your systems so you know which gaps matter most.",
+      ],
+    },
+    {
+      question: "What does a cybersecurity assessment include?",
+      answer: [
+        "ITSco's assessment reviews your existing IT stack, including network, firewalls, cloud services, workstations, and security policies, to find vulnerabilities and rank them by risk. You get a prioritized plan, not just a list of findings. Fixing those gaps typically lowers your risk ratings and leads to fewer flags during audits.",
+      ],
+    },
+    {
+      question: "How does ITSco protect against phishing and email fraud?",
+      answer: [
+        "Email fraud is one of the costliest threats businesses face: the [FBI's 2024 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf) lists $2.77 billion in reported losses from business email compromise. ITSco combines [email security](/email-security) with security awareness training that teaches your staff to spot phishing attempts before they click.",
+      ],
+    },
+    {
+      question: "How often should a business run a penetration test?",
+      answer: [
+        "At least once a year and after major changes to your systems is a sound baseline. Some businesses are required to: [PCI DSS](https://listings.pcisecuritystandards.org/documents/PCI-DSS-v4-0-SAQ-D-Merchant.pdf), the card payment standard, calls for internal and external penetration tests at least every 12 months and after significant changes. ITSco runs regular vulnerability assessments and [penetration testing](/penetration-testing-services).",
+      ],
+    },
+    {
+      question: "Does ITSco offer 24/7 security monitoring in Charlotte?",
+      answer: [
+        "Yes. ITSco provides real-time threat monitoring using intrusion detection and prevention (IDS/IPS), so malicious activity against your systems is detected right away, with detailed reporting. For around-the-clock coverage by a dedicated security team, see our [managed SOC](/managed-soc) service, which watches, investigates, and responds to threats.",
+      ],
+    },
+  ],
   citySlug: 'charlotte',
   bookingUtm: 'cyber-charlotte-bottom',
 }

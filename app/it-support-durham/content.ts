@@ -101,6 +101,43 @@ export const CONTENT: CityServiceContent = {
       },
     ],
   },
+  faqHeading: {
+    eyebrow: 'FAQ',
+    headlineLead: "Durham IT support,",
+    headlineAccent: "answered.",
+  },
+  faqs: [
+    {
+      question: "What does IT support include for a Durham business?",
+      answer: [
+        "IT support from ITSco covers help desk and computer support, 24/7 monitoring with real-time alerts, network operations, cybersecurity support, cloud services, and disaster recovery planning. Response times are set in a customized service level agreement (SLA), and our Durham team works to fix issues before they disrupt your staff, not just after someone calls.",
+      ],
+    },
+    {
+      question: "Does ITSco provide on-site IT support in Durham?",
+      answer: [
+        "Yes. ITSco is headquartered in Durham at 4601 Creekstone Drive, and our engineers provide on-site support whenever it's needed, alongside remote help desk support. Local engineers who know your environment can solve problems that a remote-only national provider can't, and we support companies across the Triangle, the Triad, and the Piedmont.",
+      ],
+    },
+    {
+      question: "How is IT support priced at ITSco?",
+      answer: [
+        "ITSco uses simple, predictable monthly pricing, generally based on the number of users and devices you need supported. Larger projects are quoted separately on an hourly or fixed-price basis, so you always know what you're paying for. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate for your company in about two minutes.",
+      ],
+    },
+    {
+      question: "How quickly does ITSco respond to IT problems?",
+      answer: [
+        "Response times are defined in your service level agreement (SLA), which is customized to your business and sets targets by how urgent each issue is. Many problems never reach your staff at all: 24/7 monitoring and real-time alerts let our team spot and fix issues early, often before anyone notices.",
+      ],
+    },
+    {
+      question: "Can ITSco support a Durham company that already has an IT person?",
+      answer: [
+        "Yes. Many companies keep an internal IT person for day-to-day priorities and bring in ITSco for what's hard to staff alone: 24/7 monitoring, after-hours coverage, security, and senior engineers for complex projects. Responsibilities are agreed in writing, so your IT person gets backup instead of a replacement.",
+      ],
+    },
+  ],
   citySlug: 'durham',
   bookingUtm: 'it-support-durham-bottom',
 }
