@@ -89,6 +89,43 @@ export const CONTENT: CityServiceContent = {
       },
     ],
   },
+  faqHeading: {
+    eyebrow: 'FAQ',
+    headlineLead: "Greensboro managed IT services,",
+    headlineAccent: "answered.",
+  },
+  faqs: [
+    {
+      question: "What is included in managed IT services for a Greensboro business?",
+      answer: [
+        "Managed IT from ITSco covers remote monitoring, help desk support, security management, cloud services, backup and disaster recovery, proactive maintenance and patching, and vulnerability management. Each engagement runs under a service level agreement (SLA) designed around your business, so you choose the services you need most and know exactly what response to expect.",
+      ],
+    },
+    {
+      question: "How much do managed IT services cost in Greensboro?",
+      answer: [
+        "Managed IT typically runs about $100 to $200 per user per month, with servers priced separately. Where you land depends on how much support your team needs and your security and compliance requirements. Our [IT Investment Calculator](/it-investment-calculator) gives a monthly estimate for your company in about two minutes.",
+      ],
+    },
+    {
+      question: "Is ITSco based in North Carolina?",
+      answer: [
+        "Yes. ITSco was founded in Durham in 1996 and has a second office in Raleigh. Our North Carolina based team supports businesses in Greensboro and across the Triad, including [High Point](/managed-it-services-high-point), [Winston-Salem](/managed-it-services-winston-salem), and [Burlington](/managed-it-services-burlington), as well as the Triangle, Charlotte, South Carolina, and Virginia.",
+      ],
+    },
+    {
+      question: "What is an IT service level agreement (SLA)?",
+      answer: [
+        "An SLA is the written agreement that defines what your IT provider covers and how fast it must respond, usually by priority level. A good SLA also spells out hours of coverage, escalation steps, and reporting. ITSco builds each SLA around the business it supports rather than forcing every client into one fixed package.",
+      ],
+    },
+    {
+      question: "Is ITSco a good fit for a small or mid-size business in Greensboro?",
+      answer: [
+        "Yes. ITSco works with small and mid-size businesses and right-sizes the services to what each company needs. Clients work directly with senior leadership, including CEO Mike Savino and CTO Greg Wassil, rather than a sales tier, and 60% of our clients have been with ITSco for five years or more.",
+      ],
+    },
+  ],
   citySlug: 'greensboro',
   bookingUtm: 'managed-it-greensboro-bottom',
 }

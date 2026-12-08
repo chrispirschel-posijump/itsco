@@ -95,5 +95,42 @@ export const CONTENT: ServiceSubContent = {
       },
     ],
   },
+  faqHeading: {
+    eyebrow: 'FAQ',
+    headlineLead: 'VoIP and business phone systems,',
+    headlineAccent: 'answered.',
+  },
+  faqs: [
+    {
+      question: "Can we keep our business phone numbers when we switch to VoIP or Teams Phone?",
+      answer: [
+        "Yes, in most cases. [FCC rules](https://www.fcc.gov/sites/default/files/porting_-_keeping_your_phone_number_when_you_change_providers.pdf) let you keep your numbers when you change providers in the same area, and VoIP providers must support the transfer. A simple port should finish in one business day; larger multi-line ports can take longer. Keep your old service active until every number has moved.",
+      ],
+    },
+    {
+      question: "Does ITSco support Microsoft Teams Phone?",
+      answer: [
+        "Yes. ITSco sets up and manages Teams Phone, which gives your team direct numbers, call routing, and voicemail in the same app they already use for chat and meetings. Many businesses retire a separate phone system and its bill. If Teams isn't the right fit, we design cloud-based or on-premises VoIP instead. See [Microsoft Teams services](/microsoft-teams-services).",
+      ],
+    },
+    {
+      question: "What does our network need for clear VoIP and Teams calls?",
+      answer: [
+        "Call quality depends on the network more than the phones. [Microsoft's connectivity test](https://learn.microsoft.com/en-us/microsoft-365/enterprise/office-365-network-mac-perf-onboarding-tool) passes Teams audio when packet loss is under 1%, latency is under 100 milliseconds, and jitter is under 30 milliseconds. ITSco assesses and optimizes your network against targets like these before go-live, with [network engineering](/network-engineering) support where it falls short.",
+      ],
+    },
+    {
+      question: "What are the 911 requirements for a business phone system?",
+      answer: [
+        "Two federal laws apply to [multi-line business phone systems](https://www.fcc.gov/mlts-911-requirements). Kari's Law requires that anyone can dial 911 without a prefix like 9, and that the call alerts someone on site, such as a front desk. RAY BAUM'S Act requires each 911 call to send a dispatchable location, meaning the street address plus floor or room.",
+      ],
+    },
+    {
+      question: "Who supports the phone system after go-live?",
+      answer: [
+        "ITSco does. Our VoIP and unified communications service includes 24/7 monitoring, maintenance, and technical support, plus encryption and fraud prevention, so problems are caught before your callers notice. Clients work directly with senior leadership, including CEO Mike Savino and CTO Greg Wassil, and 60% of our clients have been with ITSco for five years or more.",
+      ],
+    },
+  ],
   bookingUtm: 'voip-unified-communications-bottom',
 }

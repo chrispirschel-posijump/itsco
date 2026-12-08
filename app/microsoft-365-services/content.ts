@@ -121,15 +121,33 @@ export const CONTENT: ServiceSubContent = {
   },
   faqs: [
     {
-      question: 'We already have Microsoft 365 — what would ITSco do?',
+      question: 'We already have Microsoft 365. What would ITSco do?',
       answer: [
-        'Most 365 environments are underused and loosely managed. ITSco tightens security, optimizes licensing, configures the collaboration tools properly, and takes on day-to-day administration — so you get far more from what you already pay for.',
+        'Most 365 environments are underused and loosely managed. ITSco tightens security, optimizes licensing, configures the collaboration tools properly, and takes on day-to-day administration, so you get far more from what you already pay for.',
       ],
     },
     {
       question: 'Can you migrate us to Microsoft 365 from another platform?',
       answer: [
-        'Yes. ITSco handles migrations from on-premise Exchange, Google Workspace, and other platforms — moving email, files, and accounts with minimal downtime and no data loss.',
+        'Yes. ITSco handles migrations from on-premise Exchange, Google Workspace, and other platforms, moving email, files, and accounts with minimal downtime and no data loss.',
+      ],
+    },
+    {
+      question: "Is Microsoft 365 secure out of the box?",
+      answer: [
+        "Not fully. Microsoft's [security defaults](https://learn.microsoft.com/en-us/entra/fundamentals/security-defaults) require every user to register for multi-factor authentication and block older sign-in methods that bypass it, and Microsoft recommends that businesses with more advanced licenses use Conditional Access policies instead. ITSco hardens Microsoft 365 with the security and compliance controls your business actually needs.",
+      ],
+    },
+    {
+      question: "Does Microsoft back up our Microsoft 365 data?",
+      answer: [
+        "Microsoft keeps the service running, but under its [shared responsibility model](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility) your data, accounts, and devices remain your responsibility. If files are deleted, encrypted by ransomware, or lost when an account is removed, recovery depends on your own retention and backup plan. ITSco includes this in [backup and disaster recovery](/backup-disaster-recovery).",
+      ],
+    },
+    {
+      question: "How do we know we're paying for the right Microsoft 365 licenses?",
+      answer: [
+        "Start by matching each person's license to the features they use. Many companies pay for premium tiers few people need, or miss security features they should have. Microsoft's Business plans [top out at 300 users](https://learn.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-plan-options), so growing companies also need to plan the move to Enterprise plans. ITSco reviews and right-sizes licensing.",
       ],
     },
   ],
