@@ -12,7 +12,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "One of the primary reasons decision-makers are looking into outsourcing is to lower costs while maintaining the performance of critical business processes."
+    "text": "One of the primary reasons decision-makers are looking into outsourcing is to [lower costs](https://sloanreview.mit.edu/article/the-real-savings-from-it-outsourcing/) while maintaining the performance of critical business processes."
   },
   {
     "type": "p",
@@ -76,7 +76,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "According to a report from NASSCOM-McKinsey, up to 85% of IT infrastructure management activities can be done remotely as a way to reduce costs."
+    "text": "According to a report from [NASSCOM-McKinsey](https://www.reuters.com/article/urnidgns852573c400693880002576a5006e269b/cost-saving-for-it-infrastructure-management-idUS375373962720100109), up to 85% of IT infrastructure management activities can be done remotely as a way to reduce costs."
   },
   {
     "type": "h3",
@@ -143,7 +143,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Aon’s Global Risk Management Survey indicates that brand and reputational damage was the number one risk for businesses. Given these severe consequences, using managed services to maintain compliance can be far more cost-effective than hiring and training staff and keeping their skills up-to-date."
+    "text": "Aon’s [Global Risk Management Survey](https://www.aon.com/2021-global-risk-management-survey/index.html) indicates that brand and reputational damage was the number one risk for businesses. Given these severe consequences, using managed services to maintain compliance can be far more cost-effective than hiring and training staff and keeping their skills up-to-date."
   },
   {
     "type": "h2",
@@ -152,8 +152,8 @@ export const ARTICLE = [
   {
     "type": "ul",
     "items": [
-      "The Benefits of Managed IT Services",
-      "What Are Managed IT Services and What Do They Include?"
+      "[The Benefits of Managed IT Services](/blog/benefits-of-managed-it-services)",
+      "[What Are Managed IT Services and What Do They Include?](/blog/what-are-managed-it-services)"
     ]
   },
   {
@@ -166,10 +166,10 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "When you partner with ITSco, you get access to trustworthy outsourced services that are scalable and adaptable. They can also give your organization a competitive edge that will enable you to gain market share for years to come."
+    "text": "When you partner with ITSco, you get access to trustworthy [outsourced services](/services) that are scalable and adaptable. They can also give your organization a competitive edge that will enable you to gain market share for years to come."
   },
   {
     "type": "p",
-    "text": "For more information about our IT infrastructure outsourcing services, contact us today to schedule a consultation."
+    "text": "For more information about our IT infrastructure outsourcing services, [contact us today](/contact-us) to schedule a consultation."
   }
 ] as const

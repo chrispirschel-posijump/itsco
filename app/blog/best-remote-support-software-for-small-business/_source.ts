@@ -8,11 +8,11 @@ export const PAGE_TITLE = "The Best Remote IT Support Software For Small Busines
 export const ARTICLE = [
   {
     "type": "p",
-    "text": "Instead of struggling to troubleshoot IT issues over the phone or walk an end-user through steps to fix their problem, IT support specialists can leverage remote IT support software to gain access to affected systems without leaving the office."
+    "text": "Instead of struggling to troubleshoot IT issues over the phone or walk an end-user through steps to fix their problem, [IT support specialists](/helpdesk-vs-it-support) can leverage remote IT support software to gain access to affected systems without leaving the office."
   },
   {
     "type": "p",
-    "text": "These solutions allow engineers to observe user behavior, application quirks, and desktop environments to identify and address problems quickly."
+    "text": "These solutions allow engineers to observe user behavior, application quirks, and desktop environments to identify and [address problems quickly](https://www.forbes.com/sites/theyec/2021/09/17/the-importance-of-tech-support-and-remote-support-services-in-a-business-success/)."
   },
   {
     "type": "p",
@@ -48,7 +48,7 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Remote desktop software allows IT engineers to access your devices, troubleshoot problems, and perform needed maintenance without leaving their office. For the best results, you’ll need advanced features that support your business goals."
+    "text": "Remote desktop software allows IT engineers to access your devices, [troubleshoot problems](https://hbr.org/2022/02/5-challenges-of-hybrid-work-and-how-to-overcome-them), and perform needed maintenance without leaving their office. For the best results, you’ll need advanced features that support your business goals."
   },
   {
     "type": "p",
@@ -170,11 +170,11 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "As more employees shift to home-based work, the need for remote desktop IT support is steadily increasing. That said, while useful, remote software does not match the level of care and attention to detail you’ll receive with managed IT support services."
+    "text": "As more employees shift to home-based work, the need for remote desktop IT support is steadily increasing. That said, while useful, remote software does not match the level of care and attention to detail you’ll receive with [managed IT support services](/blog/what-are-managed-it-services)."
   },
   {
     "type": "p",
-    "text": "For best results, you’ll want to use your remote software in tandem with an experienced managed service provider to ensure that it can properly address your needs."
+    "text": "For best results, you’ll want to use your remote software in tandem with an [experienced managed service provider](/blog/benefits-of-managed-it-services) to ensure that it can properly address your needs."
   },
   {
     "type": "p",
@@ -190,10 +190,10 @@ export const ARTICLE = [
   },
   {
     "type": "p",
-    "text": "Partner with us and benefit from over 25 years of experience in providing industry-leading IT support to large and small businesses alike. Our dedicated team of IT professionals take time to understand your business objectives and future plans to find the right remote support software for your business."
+    "text": "Partner with us and benefit from over 25 years of experience in providing [industry-leading IT support](/services) to large and small businesses alike. Our dedicated team of IT professionals take time to understand your business objectives and future plans to find the right remote support software for your business."
   },
   {
     "type": "p",
-    "text": "For more information on how we can help you find the best remote access solution for your growing business, contact us today."
+    "text": "For more information on how we can help you find the best remote access solution for your growing business, [contact us today](/contact-us)."
   }
 ] as const
