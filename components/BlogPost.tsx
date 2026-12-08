@@ -209,21 +209,41 @@ function Hero({ post }: { post: BlogPostMeta }) {
 // Where the mid-article box (calculator or service link) goes: before
 // the section heading closest to ~45% of the way through, skipping headings
 // that sit within 3 blocks of an existing callout so two boxes never stack.
-function calculatorCalloutIndex(article: readonly BlogBlock[]): number {
+function calculatorCalloutIndex(article: readonly BlogBlock[], levels: readonly string[] = ['h2']): number {
   const target = article.length * 0.45
   const callouts = article.flatMap((b, i) => (b.type === 'callout' ? [i] : []))
   const open = article
-    .map((b, i) => (b.type === 'h2' && i > 2 ? i : -1))
+    .map((b, i) => (levels.includes(b.type) && i > 2 ? i : -1))
     .filter((i) => i > 0 && !callouts.some((c) => Math.abs(c - i) <= 3))
   // Prefer headings that don't continue a numbered list ("8. ..."), so the box
   // never splits a sequence of tips.
   const unnumbered = open.filter((i) => {
     const b = article[i]
-    return !(b.type === 'h2' && /^\d+[.)]\s/.test(b.text) && !/^1[.)]\s/.test(b.text))
+    return !((b.type === 'h2' || b.type === 'h3') && /^\d+[.)]\s/.test(b.text) && !/^1[.)]\s/.test(b.text))
   })
   const candidates = unnumbered.length ? unnumbered : open
   if (candidates.length === 0) return Math.floor(article.length / 2)
   return candidates.reduce((best, i) => (Math.abs(i - target) < Math.abs(best - target) ? i : best))
+}
+
+// Service box placement. First choice: the same unnumbered heading rule as the
+// calculator box, if it lands in the middle 30% to 70% of the post. Second: any
+// h2/h3 near 45%, even inside a numbered list (an aside between tips reads
+// fine). Last: a break between two paragraphs (raleigh-industries has one
+// early h2 and long runs of paragraphs).
+function serviceCalloutIndex(article: readonly BlogBlock[]): number {
+  const n = article.length
+  const target = n * 0.45
+  const inRange = (i: number) => i >= n * 0.3 && i <= n * 0.7
+  const nearest = (ids: number[]) =>
+    ids.reduce((best, i) => (Math.abs(i - target) < Math.abs(best - target) ? i : best))
+  const first = calculatorCalloutIndex(article, ['h2', 'h3'])
+  if (inRange(first)) return first
+  const headings = article.flatMap((b, i) => ((b.type === 'h2' || b.type === 'h3') && i > 2 ? [i] : []))
+  if (headings.length && inRange(nearest(headings))) return nearest(headings)
+  const breaks = article.flatMap((b, i) => (i > 2 && b.type === 'p' && article[i - 1].type === 'p' ? [i] : []))
+  if (breaks.length && inRange(nearest(breaks))) return nearest(breaks)
+  return first
 }
 
 function CalculatorCallout() {
@@ -456,7 +476,11 @@ export default function BlogPost({
         <ArticleBody
           article={article}
           midIndex={
-            post.calculatorCta || !hasOwnCtaCallout(article) ? calculatorCalloutIndex(article) : undefined
+            post.calculatorCta
+              ? calculatorCalloutIndex(article)
+              : hasOwnCtaCallout(article)
+                ? undefined
+                : serviceCalloutIndex(article)
           }
           midCallout={
             post.calculatorCta ? (
