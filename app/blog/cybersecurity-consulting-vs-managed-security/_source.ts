@@ -94,7 +94,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   },
   {
     type: 'callout',
-    text: "**Not sure which one you need?** Book a free 30-minute call with Mike Savino. Tell him what prompted the question, and he'll help you sort out whether you need advice, coverage, or leadership first.",
+    text: "**Not sure which one you need?** Book a free 30-minute call with Mike Savino. Share what prompted the question, and you'll sort out together whether you need advice, coverage, or leadership first.",
     cta: {
       label: 'Book a Free Consultation',
       href: 'https://calendly.com/msavino-itsco/30-minute-free-consultation-with-itsco?utm_source=blog&utm_medium=inline&utm_campaign=cybersecurity-consulting-mid',
