@@ -206,7 +206,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 22 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-05-24. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'it-due-diligence-before-acquisition',
     title: "IT Due Diligence Before an Acquisition: What Buyers Miss",
@@ -247,7 +246,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 21 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-05-10. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'cybersecurity-consulting-vs-managed-security',
     title: "Cybersecurity Consulting vs. Managed Security: What You Need",
@@ -288,7 +286,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 20 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-04-26. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'business-continuity-disaster-recovery-testing',
     title: "Business Continuity and Disaster Recovery: What to Test First",
