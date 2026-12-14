@@ -122,6 +122,129 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     ],
     draft: false,
   },
+  // ── Post 22 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-05-24. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'it-due-diligence-before-acquisition',
+    title: "IT Due Diligence Before an Acquisition: What Buyers Miss",
+    category: 'Business Insights',
+    excerpt:
+      "IT due diligence shows what a company's technology will cost you after closing. See what buyers miss, what to ask for, and how findings can change the deal.",
+    heroImage: '/images/hero/consulting/pexels-ketut-subiyanto-4963438.jpg',
+    publishedDate: '2027-05-24',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is IT due diligence?",
+        answer:
+          "IT due diligence is a review of a company's technology before an acquisition. It covers equipment, software, contracts, security, compliance, staff, and the cost of combining systems, so the buyer can adjust the price, the terms, or the plan before closing.",
+      },
+      {
+        question: "When should IT due diligence start?",
+        answer:
+          "Start it alongside the financial and legal review, while you can still change the price and terms. Waiting until the final week usually means relying on the seller's own answers, with no time to check them.",
+      },
+      {
+        question: "How long does IT due diligence take?",
+        answer:
+          "It depends on the size of the company, the number of locations, and how quickly the seller shares information. If time is short, focus first on signs of an intruder, contracts and licenses, and time with the person who runs IT.",
+      },
+      {
+        question: "Can IT findings change the price of a deal?",
+        answer:
+          "Yes. Old equipment, licenses that don't transfer, and security gaps all have a cost you can estimate. Buyers use those findings to lower the price, add a condition to closing, ask for protection in the agreement, or plan a budget for the first year.",
+      },
+      {
+        question: "What if the seller won't share IT details?",
+        answer:
+          "Treat it as a finding. There may be a good reason, such as keeping the sale confidential, so offer a confidentiality agreement or a limited review. If the answer is still no, ask your attorney about stronger protection in the agreement, and consider whether the deal is worth the risk.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 21 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-05-10. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'cybersecurity-consulting-vs-managed-security',
+    title: "Cybersecurity Consulting vs. Managed Security: What You Need",
+    category: 'Cybersecurity',
+    excerpt:
+      "Cybersecurity consulting tells you what to fix. Managed security runs your defenses. Learn which one you need, what each delivers, and when a vCISO fits.",
+    heroImage: '/images/hero/services/pexels-divinetechygirl-1181320.jpg',
+    publishedDate: '2027-05-10',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What does a cybersecurity consultant do?",
+        answer:
+          "A cybersecurity consultant answers a defined question about your security, such as where you are most exposed or what you need before an audit. The work usually ends with an assessment, a plan, a policy, or test results. Carrying out the plan is a separate job.",
+      },
+      {
+        question: "What is a virtual CISO?",
+        answer:
+          "A virtual CISO, or vCISO, is a part-time chief information security officer. They set security priorities, build the budget, report to leadership, and direct the vendors and staff who do the daily work, without the cost of a full-time executive.",
+      },
+      {
+        question: "Do we need both cybersecurity consulting and managed security?",
+        answer:
+          "Many companies use both at different times. Managed security provides daily protection, and consulting helps when you face a specific decision, deadline, or change. If nobody is watching your systems today, start with managed security.",
+      },
+      {
+        question: "Can one company provide both?",
+        answer:
+          "Yes, and it can make the work simpler, because the people who find a problem can also fix it. Ask the firm to say openly when it is recommending its own services, and make sure you own the report and are free to hire someone else.",
+      },
+      {
+        question: "Who is responsible if there is a breach?",
+        answer:
+          "Your company remains responsible for its data and its legal duties, even when a provider runs your security. Your agreement may give the provider specific obligations, so have an attorney review it. Name one leader inside the company to oversee the work.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 20 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-04-26. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'business-continuity-disaster-recovery-testing',
+    title: "Business Continuity and Disaster Recovery: What to Test First",
+    category: 'Managed IT',
+    excerpt:
+      "Business continuity and disaster recovery are not the same as backup. Learn what each one covers, how long recovery should take, and what to test each year.",
+    heroImage: '/images/supporting/industries/pexels-fauxels-3184299.jpg',
+    publishedDate: '2027-04-26',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "Is backup the same as disaster recovery?",
+        answer:
+          "No. Backup is a copy of your data. Disaster recovery is the plan for rebuilding the systems that use it, in the right order and within a set time. You can have a perfect backup and still be offline for weeks if nobody has planned the recovery.",
+      },
+      {
+        question: "What is the difference between business continuity and disaster recovery?",
+        answer:
+          "Disaster recovery brings your technology back. Business continuity keeps the company operating in the meantime, including how you serve customers, reach employees, and do essential work by hand. Disaster recovery is one part of business continuity.",
+      },
+      {
+        question: "How often should we test our disaster recovery plan?",
+        answer:
+          "A good starting point is restoring a few files every month, restoring one important system every quarter, and walking through a scenario with leadership every year. Test again after any major change to your systems.",
+      },
+      {
+        question: "What are RTO and RPO?",
+        answer:
+          "RTO, or recovery time objective, is how long a system can be down before it seriously hurts the business. RPO, or recovery point objective, is how much recent data you can afford to lose. Leadership should set both, because shorter targets cost more.",
+      },
+      {
+        question: "Does HIPAA require a disaster recovery plan?",
+        answer:
+          "Yes. The HIPAA Security Rule requires a data backup plan, a disaster recovery plan, and an emergency mode operation plan. Testing those plans is an addressable requirement, so you must either do it or document why a different approach is reasonable.",
+      },
+    ],
+    draft: true,
+  },
   // ── Post 19 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-04-12. Flip draft: false and redeploy that day.
   {
