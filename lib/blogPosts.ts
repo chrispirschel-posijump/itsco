@@ -124,14 +124,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 19 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-04-12. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'it-assessment-what-to-expect',
     title: "IT Assessment: What It Covers and What You Should Get",
     category: 'Business Insights',
     excerpt:
       "What an IT assessment should cover, how long it takes, what to prepare, and the documents you should have in hand when it ends.",
-    heroImage: '/images/supporting/consulting/pexels-thisisengineering-3862127.jpg',
+    heroImage: '/images/hero/blog/jakub-zerdzicki-EL16ACtwLxg-unsplash.jpg',
     publishedDate: '2027-04-12',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
     faqs: [
@@ -166,14 +165,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   // ── Post 18 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-03-29. Flip draft: false and redeploy that day.
   // PRE-PUBLISH VERIFY: CMMC and HIPAA status (see _source.ts header).
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'year-round-it-compliance',
     title: "IT Compliance All Year: What Compliance as a Service Covers",
     category: 'Cybersecurity',
     excerpt:
       "IT compliance doesn't end with the audit. See what compliance as a service covers for HIPAA, CMMC, and cyber insurance, and what stays your job.",
-    heroImage: '/images/supporting/industries/scott-graham-5fNmWej4tAA-unsplash.jpg',
+    heroImage: '/images/hero/blog/zulfugar-karimov--nBClEqKKVM-unsplash.jpg',
     publishedDate: '2027-03-29',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
     faqs: [
@@ -208,14 +206,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   // ── Post 17 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-03-15. Flip draft: false and redeploy that day.
   // PRE-PUBLISH VERIFY: BLS ECEC benefits share, CMMC status (see _source.ts).
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'managed-soc-vs-mdr-vs-siem',
     title: "Do You Need a 24/7 SOC? Managed SOC, MDR, and SIEM Explained",
     category: 'Cybersecurity',
     excerpt:
       "Do you need a 24/7 SOC? What managed SOC, MDR, and SIEM each do, who answers the alert at 2 a.m., and how a mid-size company decides what to buy.",
-    heroImage: '/images/hero/services/pexels-cookiecutter-17489157.jpg',
+    heroImage: '/images/hero/blog/freestocks-I_pOqP6kCOI-unsplash.jpg',
     publishedDate: '2027-03-15',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
     faqs: [
