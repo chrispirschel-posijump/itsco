@@ -122,6 +122,126 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     ],
     draft: false,
   },
+  // ── Post 16 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-03-01. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'managed-network-services-vs-network-engineering',
+    title: "Managed Network Services vs. Network Engineering",
+    category: 'Managed IT',
+    excerpt:
+      "Network engineering designs and builds your network. Managed network services keep it running. Learn which one you need, or whether you need both.",
+    heroImage: '/images/hero/services/creatopy-mlwrIzr7yNs-unsplash.jpg',
+    publishedDate: '2027-03-01',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What are managed network services?",
+        answer:
+          "Managed network services are the ongoing monitoring, maintenance, and support of a business network by an outside provider, usually for a recurring monthly fee. They typically cover switches, firewalls, wireless, and internet connections, along with updates, troubleshooting, and regular reporting.",
+      },
+      {
+        question: "What does a network engineer do?",
+        answer:
+          "A network engineer designs, builds, and improves business networks. That includes planning a network for a new location, replacing aging equipment, connecting offices and cloud systems, separating sensitive systems, and finding the cause of recurring performance problems.",
+      },
+      {
+        question: "Do we need both managed network services and network engineering?",
+        answer:
+          "Many growing companies need both over time, but not always at once. Engineering gets the network right for the business, and managed services keep it that way. If your network fits the business and only lacks attention, you can start with management alone.",
+      },
+      {
+        question: "Which should come first?",
+        answer:
+          "Start with engineering if the network is failing, undersized, or out of support. Start with management if the network is sound but nobody is monitoring or updating it. If you don't know which applies, a short network assessment will tell you.",
+      },
+      {
+        question: "Can our internal IT team stay in control?",
+        answer:
+          "Yes. You can outsource all or part of network management. Many internal IT teams keep decisions and day-to-day user support, and have a provider handle monitoring, updates, and advanced troubleshooting. Your company should always hold its own administrator access and documentation.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 15 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-02-15. Flip draft: false and redeploy that day.
+  // LIGHT DRAFT: waiting on AI readiness tool details from Zack.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'ai-roadmap-90-day-plan',
+    title: "AI Roadmap: A 90-Day Plan for Mid-Size Companies",
+    category: 'AI',
+    excerpt:
+      "An AI roadmap for companies of 50 to 500 people: what to do in the first 30, 60, and 90 days, who owns it, and how to decide which pilots deserve a budget.",
+    heroImage: '/images/supporting/services/nastuh-abootalebi-eHD8Y1Znfpk-unsplash.jpg',
+    publishedDate: '2027-02-15',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What should an AI roadmap include?",
+        answer:
+          "An AI roadmap should name the business problems you want AI to solve, the order you'll tackle them in, an owner for each, the data and security work they depend on, and how you'll measure results. It should also say what happens if a pilot doesn't work.",
+      },
+      {
+        question: "How long does it take to build an AI roadmap?",
+        answer:
+          "A mid-size company can build a useful first version in about 90 days: 30 days to take stock and choose a use case, 30 days to run a small pilot, and 30 days to measure the result and plan the rest of the year.",
+      },
+      {
+        question: "Who should own the AI roadmap?",
+        answer:
+          "A business executive should own it, usually the CEO, COO, or CFO, with IT responsible for data, security, and integration. Each use case also needs its own owner in the department that will use it.",
+      },
+      {
+        question: "Do we need AI governance before we start a pilot?",
+        answer:
+          "You need basic rules first: which tools are approved, what data can't go into them, and who reviews the output. In RSM's 2026 middle market survey, 67% of respondents said they establish AI governance controls before pilots or production. A full governance program can develop as you go.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 14 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-02-01. Flip draft: false and redeploy that day.
+  // PRE-PUBLISH VERIFY: BLS ECEC benefits share (see _source.ts header).
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'engineering-staff-augmentation',
+    title: "IT Staff Augmentation for Engineering: When It Beats a Hire",
+    category: 'Managed IT',
+    excerpt:
+      "Built by an integrator, now on its own? How engineering staff augmentation keeps complex systems running, what it costs against a hire, and when to hire.",
+    heroImage: '/images/hero/services/pexels-mizunokozuki-12902858.jpg',
+    publishedDate: '2027-02-01',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is engineering staff augmentation?",
+        answer:
+          "Engineering staff augmentation places an experienced engineer from an outside provider inside your team. They work in your tools and follow your priorities, on a part-time, full-time, short-term, or ongoing basis, without joining your payroll.",
+      },
+      {
+        question: "How is staff augmentation different from managed services?",
+        answer:
+          "With staff augmentation, your team stays in charge and an outside engineer adds skills and capacity. With managed services, the provider takes responsibility for running an agreed part of your IT. Many companies use both.",
+      },
+      {
+        question: "Can staff augmentation be part-time and ongoing?",
+        answer:
+          "Yes. It's often used for short projects, but it also works as a standing arrangement, such as two days a week or a few days a month. That suits complex systems that need regular senior attention but don't create a full-time job.",
+      },
+      {
+        question: "How much does a full-time network engineer cost?",
+        answer:
+          "The Bureau of Labor Statistics reports median pay of $134,050 for computer network architects, a group that includes network engineers (May 2025). With benefits at 30% of total compensation, a hire at the median costs about $191,500 a year, before recruiting and training.",
+      },
+      {
+        question: "Who owns the documentation when the engagement ends?",
+        answer:
+          "Your company should. Agree on it before work starts, keep diagrams and configurations in systems you control, and make sure your company holds the administrator accounts. A clean handoff should be part of the agreement.",
+      },
+    ],
+    draft: true,
+  },
   // ── Post 13: first post of the Jan to Jun 2027 sprint ──────────────────
   // Scheduled for 2027-01-18. Flip draft: false and redeploy on Jan 18.
   // PRE-PUBLISH VERIFY: BLS ECEC benefits share (see _source.ts header).
