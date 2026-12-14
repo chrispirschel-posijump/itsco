@@ -91,7 +91,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   },
   {
     type: 'p',
-    text: "When the vCIO comes from your managed IT partner, the advice starts from real data: ticket trends, aging hardware, license counts, and the security alerts the partner already sees every day. That's the biggest advantage of the model. The trade-off is that the person advising on what to buy works for a company that may sell it. A good vCIO handles that openly, by saying so whenever a recommendation touches services their firm provides. Before you sign, ask for a sample roadmap and a sample review agenda. If the provider can't show you either, you're being offered an account review, not a vCIO.",
+    text: "When the vCIO comes from your managed IT partner, the advice starts from real data: ticket trends, aging hardware, license counts, and the security alerts the partner already sees every day. That's the biggest advantage of the model. The trade-off is that the person advising on what to buy works for a company that may sell it. A good vCIO handles that openly, by saying so whenever a recommendation touches services their firm provides. Before you sign, ask who will lead your reviews, and what decisions you should expect to make in the first one. If the answer is mostly about tickets and renewals, you're being offered an account review, not a vCIO.",
   },
 
   { type: 'h2', text: 'What an IT Director Actually Does' },
