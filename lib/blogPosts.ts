@@ -124,7 +124,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 16 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-03-01. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'managed-network-services-vs-network-engineering',
     title: "Managed Network Services vs. Network Engineering",
@@ -166,14 +165,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   // ── Post 15 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-02-15. Flip draft: false and redeploy that day.
   // LIGHT DRAFT: waiting on AI readiness tool details from Zack.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'ai-roadmap-90-day-plan',
     title: "AI Roadmap: A 90-Day Plan for Mid-Size Companies",
     category: 'AI',
     excerpt:
       "An AI roadmap for companies of 50 to 500 people: what to do in the first 30, 60, and 90 days, who owns it, and how to decide which pilots deserve a budget.",
-    heroImage: '/images/supporting/services/nastuh-abootalebi-eHD8Y1Znfpk-unsplash.jpg',
+    heroImage: '/images/hero/blog/aerps-com-bUUrG6CMHiA-unsplash.jpg',
     publishedDate: '2027-02-15',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
     faqs: [
@@ -203,7 +201,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   // ── Post 14 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-02-01. Flip draft: false and redeploy that day.
   // PRE-PUBLISH VERIFY: BLS ECEC benefits share (see _source.ts header).
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'engineering-staff-augmentation',
     title: "IT Staff Augmentation for Engineering: When It Beats a Hire",
