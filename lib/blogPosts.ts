@@ -122,6 +122,88 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     ],
     draft: false,
   },
+  // ── Post 24 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-06-21. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'charlotte-industries',
+    title: "Charlotte's Key Industries and What Each Needs From IT",
+    category: 'Business Insights',
+    excerpt:
+      "Charlotte's key industries each face different IT risks and rules. See what finance, healthcare, manufacturing, and others need, and what to ask a provider.",
+    heroImage: '/images/hero/local/charlotte nc 3.jpg',
+    publishedDate: '2027-06-21',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What are the biggest industries in Charlotte?",
+        answer:
+          "By jobs, the largest private groups in the Charlotte metro area are trade, transportation, and utilities, followed by professional and business services, education and health services, leisure and hospitality, and financial activities. These are early Bureau of Labor Statistics figures for October 2026.",
+      },
+      {
+        question: "Do small financial companies have to follow the FTC Safeguards Rule?",
+        answer:
+          "Many do. The rule covers businesses such as mortgage brokers, finance companies, and tax preparers, even small ones. Companies with information on fewer than 5,000 consumers are excused from some requirements, such as a written incident response plan, but still need a security program.",
+      },
+      {
+        question: "Does an accounting firm need a written security plan?",
+        answer:
+          "Yes. The IRS says the law requires tax and accounting professionals to have a written information security plan, regardless of the firm's size. The plan can match the size of the firm, so a sole practitioner's can be much shorter than a large firm's.",
+      },
+      {
+        question: "Should we choose an IT provider that only serves our industry?",
+        answer:
+          "Not necessarily. Look for a provider that knows your rules, your main software, and your busy season, and can introduce you to a similar client. Experience in several industries can help, because good ideas often carry over.",
+      },
+      {
+        question: "What should every Charlotte business have in place?",
+        answer:
+          "Start with multi-factor sign-in, tested backups, someone who responds to security alerts at any hour, and a clear process for shutting off accounts when people leave. Then add what your industry's rules and customers require.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 23 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-06-07. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'voip-for-business-teams-phone',
+    title: "VoIP for Business: Is Teams Phone the Right Choice?",
+    category: 'Managed IT',
+    excerpt:
+      "VoIP for business comes in two main forms: Teams Phone, or a dedicated system. Compare them, see what you'll pay for, and learn how to switch smoothly.",
+    heroImage: '/images/hero/services/pexels-diva-plavalaguna-6937858.jpg',
+    publishedDate: '2027-06-07',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "Is Teams Phone the same as VoIP?",
+        answer:
+          "Teams Phone is one type of VoIP. VoIP means calls travel over the internet, and Teams Phone does that inside Microsoft Teams. Other VoIP systems use their own apps and phones.",
+      },
+      {
+        question: "Do we need desk phones with Teams Phone?",
+        answer:
+          "Not for everyone. Most people can make calls from a computer with a headset or from the mobile app. Front desks, shared spaces, and warehouses usually still need a physical phone.",
+      },
+      {
+        question: "Can we keep our phone numbers?",
+        answer:
+          "Usually, yes. Moving a number to a new provider is common, and it takes some planning. Keep your old service active until the move is finished, because canceling early can cost you the number.",
+      },
+      {
+        question: "What happens to our phones if the internet goes down?",
+        answer:
+          "VoIP calls need a connection, so decide in advance where calls should go. Most systems can send them to cell phones or voicemail, and the mobile app can keep working on cellular data. A second internet connection helps if the phone is critical to your business.",
+      },
+      {
+        question: "Do 911 rules apply to office phone systems?",
+        answer:
+          "Yes. Federal rules for systems made, sold, leased, or installed after February 16, 2020 require direct 911 dialing, and location details with the call. They also require an alert to someone such as the front desk, if the system can send one without an upgrade.",
+      },
+    ],
+    draft: true,
+  },
   // ── Post 22 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-05-24. Flip draft: false and redeploy that day.
   // TEMPORARY hero image: replace before publish.
