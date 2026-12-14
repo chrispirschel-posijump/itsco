@@ -153,7 +153,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: "Should we choose an IT provider that only serves our industry?",
         answer:
-          "Not necessarily. Look for a provider that knows your rules, your main software, and your busy season, and can introduce you to a similar client. Experience in several industries can help, because good ideas often carry over.",
+          "Not necessarily. Look for a provider that knows your rules, your main software, and your busy season. Experience in several industries can help, because good ideas often carry over.",
       },
       {
         question: "What should every Charlotte business have in place?",

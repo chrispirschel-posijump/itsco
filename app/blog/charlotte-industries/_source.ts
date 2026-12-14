@@ -154,7 +154,6 @@ export const ARTICLE: readonly BlogBlock[] = [
       'They ask how you make money before they ask about your servers',
       'They can name the rules that apply to you, and the ones that don\'t',
       'They know the main software in your field, and who to call when it breaks',
-      'They can introduce you to a client in a similar business',
       'They ask about your busy season before they suggest a start date',
     ],
   },

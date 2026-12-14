@@ -69,7 +69,7 @@ export const ARTICLE: readonly BlogBlock[] = [
   },
   {
     type: 'p',
-    text: 'Ask to see a sample, with the client\'s details removed, before you agree to anything. It tells you more than any description of the process.',
+    text: 'Before you agree to anything, ask for a written list of what you will receive, and confirm that you will own all of it. If the list is vague, the report probably will be too.',
   },
   {
     type: 'callout',
