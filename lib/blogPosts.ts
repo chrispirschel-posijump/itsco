@@ -122,6 +122,131 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     ],
     draft: false,
   },
+  // ── Post 19 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-04-12. Flip draft: false and redeploy that day.
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'it-assessment-what-to-expect',
+    title: "IT Assessment: What It Covers and What You Should Get",
+    category: 'Business Insights',
+    excerpt:
+      "What an IT assessment should cover, how long it takes, what to prepare, and the documents you should have in hand when it ends.",
+    heroImage: '/images/supporting/consulting/pexels-thisisengineering-3862127.jpg',
+    publishedDate: '2027-04-12',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is included in an IT assessment?",
+        answer:
+          "A full IT assessment covers equipment and software, network and cloud, security, backup and recovery, compliance, spending and vendors, and how support is staffed. It should end with an inventory, a ranked list of risks, a plan with costs, a leadership summary, and a review meeting.",
+      },
+      {
+        question: "How long does an IT assessment take?",
+        answer:
+          "For a mid-size company, plan on weeks instead of days. The number of locations, systems, and compliance rules makes the biggest difference. Gathering invoices, contracts, and past audit reports before you start will shorten it.",
+      },
+      {
+        question: "How often should a company do an IT assessment?",
+        answer:
+          "Many companies do a full assessment every two to three years, with a lighter review each year. Do one sooner if you're facing an acquisition, a change of provider, fast growth, or a new compliance requirement.",
+      },
+      {
+        question: "Is an IT assessment the same as a security audit?",
+        answer:
+          "No. An IT assessment looks at your whole technology environment, including cost, age, support, and fit with your business plans. A security audit checks your protections against a specific standard. An assessment often shows whether you need an audit.",
+      },
+      {
+        question: "Do we have to hire the company that did the assessment?",
+        answer:
+          "No. You should own the report, inventory, and plan, and be free to act on them with any provider or your own team. Confirm that in writing before the assessment starts.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 18 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-03-29. Flip draft: false and redeploy that day.
+  // PRE-PUBLISH VERIFY: CMMC and HIPAA status (see _source.ts header).
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'year-round-it-compliance',
+    title: "IT Compliance All Year: What Compliance as a Service Covers",
+    category: 'Cybersecurity',
+    excerpt:
+      "IT compliance doesn't end with the audit. See what compliance as a service covers for HIPAA, CMMC, and cyber insurance, and what stays your job.",
+    heroImage: '/images/supporting/industries/scott-graham-5fNmWej4tAA-unsplash.jpg',
+    publishedDate: '2027-03-29',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is compliance as a service?",
+        answer:
+          "Compliance as a service is an ongoing arrangement where a provider runs your compliance program through the year. That usually includes monitoring, updates, risk analysis, policy reviews, employee training, and collecting the evidence auditors, insurers, and customers ask for.",
+      },
+      {
+        question: "How often does HIPAA require a risk analysis?",
+        answer:
+          "The HIPAA Security Rule doesn't set a fixed schedule. It requires an accurate and thorough risk analysis, plus periodic evaluation when your operations or environment change. Many organizations update it every year and after any major change.",
+      },
+      {
+        question: "How often is a CMMC affirmation due?",
+        answer:
+          "A senior official must affirm compliance after each assessment and every year after that. Level 1 contractors also complete a self-assessment every year, and Level 2 contractors complete one every three years.",
+      },
+      {
+        question: "What is changing in the HIPAA Privacy Rule in 2027?",
+        answer:
+          "A final rule issued in November 2026 cuts the time to answer patient record requests from 30 days to 15 calendar days, with one 30-day extension. It also requires fee schedules to be posted and ends the signed acknowledgment of the Notice of Privacy Practices. Organizations must comply by July 19, 2027.",
+      },
+      {
+        question: "Can we outsource responsibility for compliance?",
+        answer:
+          "No. You can outsource most of the work, but your company is still responsible for the result. Leaders still decide which risks to accept, approve policies, and sign affirmations and insurance applications.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 17 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-03-15. Flip draft: false and redeploy that day.
+  // PRE-PUBLISH VERIFY: BLS ECEC benefits share, CMMC status (see _source.ts).
+  // TEMPORARY hero image: replace before publish.
+  {
+    slug: 'managed-soc-vs-mdr-vs-siem',
+    title: "Do You Need a 24/7 SOC? Managed SOC, MDR, and SIEM Explained",
+    category: 'Cybersecurity',
+    excerpt:
+      "Do you need a 24/7 SOC? What managed SOC, MDR, and SIEM each do, who answers the alert at 2 a.m., and how a mid-size company decides what to buy.",
+    heroImage: '/images/hero/services/pexels-cookiecutter-17489157.jpg',
+    publishedDate: '2027-03-15',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is SOC as a service?",
+        answer:
+          "SOC as a service, also called a managed SOC, gives you a security operations center run by an outside provider. Its analysts watch your systems around the clock, investigate alerts, and respond to threats, so you don't have to hire and schedule your own team.",
+      },
+      {
+        question: "What is the difference between MDR and a SOC?",
+        answer:
+          "A SOC is a team that watches your security as a whole. MDR, or managed detection and response, is a service that finds and stops threats, usually starting with computers and servers. Most MDR providers have a SOC behind them, so ask how much of your environment each one covers.",
+      },
+      {
+        question: "What is the difference between a SIEM and a SOC?",
+        answer:
+          "A SIEM is software that collects activity records and flags suspicious patterns. A SOC is the team that investigates those flags and acts on them. A SIEM without people watching it can record an attack, but it won't stop one.",
+      },
+      {
+        question: "Does HIPAA require 24/7 monitoring?",
+        answer:
+          "Not in those words. The HIPAA Security Rule requires regular review of system activity, controls that record activity, and a process for responding to security incidents. Round-the-clock monitoring is one strong way to meet those requirements and document it.",
+      },
+      {
+        question: "Can our IT team handle security monitoring?",
+        answer:
+          "During business hours, often yes. Around the clock is harder, because covering one position every hour of the week takes at least five people. Many companies keep IT decisions in-house and use a provider for overnight and weekend coverage.",
+      },
+    ],
+    draft: true,
+  },
   // ── Post 16 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-03-01. Flip draft: false and redeploy that day.
   {
