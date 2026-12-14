@@ -122,6 +122,47 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     ],
     draft: false,
   },
+  // ── Post 13: first post of the Jan to Jun 2027 sprint ──────────────────
+  // Scheduled for 2027-01-18. Flip draft: false and redeploy on Jan 18.
+  // PRE-PUBLISH VERIFY: BLS ECEC benefits share (see _source.ts header).
+  {
+    slug: 'vcio-vs-fractional-cio-vs-it-director',
+    title: 'vCIO, Fractional CIO, or IT Director: Which Do You Need?',
+    category: 'Business Insights',
+    excerpt:
+      'A vCIO, a fractional CIO, and an IT director do different jobs. Here is how a 50 to 500 person company decides which one it needs, and what each costs.',
+    heroImage: '/images/hero/blog/mediensturmer-aWf7mjwwJJo-unsplash.jpg',
+    publishedDate: '2027-01-18',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: 'What is a vCIO?',
+        answer:
+          "A vCIO, or virtual chief information officer, is a part-time technology executive who owns IT strategy, the IT budget, and the roadmap for a company that doesn't have a full-time CIO. Most vCIOs are provided by a managed IT partner and work on a regular rhythm: quarterly business reviews, an annual budget and roadmap, and input on major vendor and security decisions.",
+      },
+      {
+        question: 'How much does a vCIO cost?',
+        answer:
+          "It depends on how it's delivered. When a managed IT partner provides it, vCIO service is often included in the managed services agreement or priced as a defined monthly service, so ask exactly what's in scope. Independent fractional CIOs typically charge $6,000 to $12,000 a month, based on published benchmarks. For comparison, a full-time IT director at the BLS median salary costs about $250,000 a year with benefits.",
+      },
+      {
+        question: "What's the difference between a vCIO and an IT director?",
+        answer:
+          'A vCIO is an executive who decides what technology the business should invest in and why. An IT director is a full-time manager who runs IT operations: the team, systems, projects, and vendors. Many growing companies need both, with the IT director carrying out the roadmap the vCIO helps set.',
+      },
+      {
+        question: 'Does a vCIO replace an internal IT team?',
+        answer:
+          "No. A vCIO works at the executive level and doesn't handle day-to-day support. Operations stay with your internal IT staff, your managed IT partner, or both. The vCIO makes sure that work is pointed at the right business priorities.",
+      },
+      {
+        question: 'Who does a vCIO report to?',
+        answer:
+          'Usually the CEO, or the COO or CFO at companies where technology sits under operations or finance. The vCIO should have a seat in budget planning and in the leadership meetings where technology decisions are made. Reporting to the IT director instead turns the role into an advisor to IT rather than to the business.',
+      },
+    ],
+    draft: true,
+  },
   // ── Post 12 of the editorial roadmap — CAPSTONE ─────────────────────────
   // Scheduled for 2027-01-04. Flip draft: false and redeploy on Jan 4.
   //
