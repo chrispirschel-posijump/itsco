@@ -124,7 +124,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 24 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-06-21. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'charlotte-industries',
     title: "Charlotte's Key Industries and What Each Needs From IT",
@@ -165,7 +164,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 23 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-06-07. Flip draft: false and redeploy that day.
-  // TEMPORARY hero image: replace before publish.
   {
     slug: 'voip-for-business-teams-phone',
     title: "VoIP for Business: Is Teams Phone the Right Choice?",
