@@ -6,12 +6,13 @@
 // Sources verified December 14, 2026:
 //  - BLS OOH, computer and information systems managers: $175,140
 //    median, May 2025. The category names IT directors, CIOs, and CTOs.
-//  - BLS ECEC (2026 Q2, June 2026): benefits are 30.0% of total
+//  - BLS ECEC (2026 Q3, September 2026): benefits are 30.0% of total
 //    compensation for private industry. $175,140 / 0.70 = ~$250,000.
 //  - Fractional benchmark reuses the source cited in Post 8.
 //
-// PRE-PUBLISH VERIFY: BLS released new ECEC data on December 16, 2026.
-// Confirm the 30% benefits share (and the ~$250,000 figure) before Jan 18.
+// VERIFIED December 16, 2026: BLS ECEC September 2026 (released Dec 16)
+// still puts private industry benefits at 30.0% ($14.22 of $47.39 an hour).
+// Figures unchanged. Next release: March 11, 2027.
 
 import type { BlogBlock } from '@/components/BlogPost'
 
@@ -68,7 +69,7 @@ export const ARTICLE: readonly BlogBlock[] = [
       ],
     ],
     caption:
-      'IT director cost: BLS median pay for computer and information systems managers, the category that includes IT directors ($175,140, May 2025), with benefits at 30% of total compensation (BLS, June 2026). Fractional range: published market benchmarks. Your numbers will vary by market and scope.',
+      'IT director cost: BLS median pay for computer and information systems managers, the category that includes IT directors ($175,140, May 2025), with benefits at 30% of total compensation (BLS, September 2026). Fractional range: published market benchmarks. Your numbers will vary by market and scope.',
   },
   {
     type: 'p',

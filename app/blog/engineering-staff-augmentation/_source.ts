@@ -7,12 +7,13 @@
 // Sources verified December 14, 2026:
 //  - BLS OOH, computer network architects (the page also calls them network
 //    engineers): $134,050 median, May 2025.
-//  - BLS ECEC (2026 Q2): benefits are 30.0% of total compensation.
+//  - BLS ECEC (2026 Q3, September 2026): benefits are 30.0% of total compensation.
 //    $134,050 / 0.70 = ~$191,500. At 2 days a week (832 hours a year),
 //    that is ~$230 per hour needed. At 2,080 hours, ~$92.
 //
-// PRE-PUBLISH VERIFY: new BLS ECEC data is due December 16, 2026. Confirm
-// the 30% benefits share and the figures built on it before Feb 1.
+// VERIFIED December 16, 2026: BLS ECEC September 2026 (released Dec 16)
+// still puts private industry benefits at 30.0% ($14.22 of $47.39 an hour).
+// Figures unchanged. Next release: March 11, 2027.
 
 import type { BlogBlock } from '@/components/BlogPost'
 

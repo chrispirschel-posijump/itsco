@@ -8,14 +8,15 @@
 //    661 cases handled November 2024 to October 2025; 84% of them came from
 //    organizations under 1,000 employees.
 //  - BLS OOH, information security analysts: $129,180 median, May 2025.
-//  - BLS ECEC (2026 Q2): benefits are 30.0% of total compensation.
+//  - BLS ECEC (2026 Q3, September 2026): benefits are 30.0% of total compensation.
 //    $129,180 / 0.70 = ~$184,500. Five analysts = ~$920,000.
 //    168 hours a week / 40 = 4.2 people for one seat, before time off.
 //  - 45 CFR 164.308 and 164.312: activity review, incident response, and
 //    audit controls. No 24/7 monitoring requirement in the text.
 //
-// PRE-PUBLISH VERIFY: BLS ECEC benefits share (data due December 16, 2026)
-// and the CMMC program status before March 15.
+// BLS ECEC verified December 16, 2026: September 2026 private industry
+// benefits still 30.0%, figures unchanged.
+// PRE-PUBLISH VERIFY: the CMMC program status before March 15.
 
 import type { BlogBlock } from '@/components/BlogPost'
 

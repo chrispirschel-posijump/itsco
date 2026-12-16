@@ -405,7 +405,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 17 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-03-15. Flip draft: false and redeploy that day.
-  // PRE-PUBLISH VERIFY: BLS ECEC benefits share, CMMC status (see _source.ts).
+  // PRE-PUBLISH VERIFY: CMMC status (see _source.ts). BLS share verified Dec 16.
   {
     slug: 'managed-soc-vs-mdr-vs-siem',
     title: "Do You Need a 24/7 SOC? Managed SOC, MDR, and SIEM Explained",
@@ -522,7 +522,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 14 of the editorial roadmap ────────────────────────────────────
   // Scheduled for 2027-02-01. Flip draft: false and redeploy that day.
-  // PRE-PUBLISH VERIFY: BLS ECEC benefits share (see _source.ts header).
   {
     slug: 'engineering-staff-augmentation',
     title: "IT Staff Augmentation for Engineering: When It Beats a Hire",
@@ -563,7 +562,6 @@ export const BLOG_POSTS: readonly BlogPost[] = [
   },
   // ── Post 13: first post of the Jan to Jun 2027 sprint ──────────────────
   // Scheduled for 2027-01-18. Flip draft: false and redeploy on Jan 18.
-  // PRE-PUBLISH VERIFY: BLS ECEC benefits share (see _source.ts header).
   {
     slug: 'vcio-vs-fractional-cio-vs-it-director',
     title: 'vCIO, Fractional CIO, or IT Director: Which Do You Need?',
