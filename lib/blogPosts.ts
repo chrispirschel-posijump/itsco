@@ -122,6 +122,484 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     ],
     draft: false,
   },
+  // ── Post 24 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-06-21. Flip draft: false and redeploy that day.
+  {
+    slug: 'charlotte-industries',
+    title: "Charlotte's Key Industries and What Each Needs From IT",
+    category: 'Business Insights',
+    excerpt:
+      "Charlotte's key industries each face different IT risks and rules. See what finance, healthcare, manufacturing, and others need, and what to ask a provider.",
+    heroImage: '/images/hero/local/charlotte nc 3.jpg',
+    publishedDate: '2027-06-21',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What are the biggest industries in Charlotte?",
+        answer:
+          "By jobs, the largest private groups in the Charlotte metro area are trade, transportation, and utilities, followed by professional and business services, education and health services, leisure and hospitality, and financial activities. These are early Bureau of Labor Statistics figures for October 2026.",
+      },
+      {
+        question: "Do small financial companies have to follow the FTC Safeguards Rule?",
+        answer:
+          "Many do. The rule covers businesses such as mortgage brokers, finance companies, and tax preparers, even small ones. Companies with information on fewer than 5,000 consumers are excused from some requirements, such as a written incident response plan, but still need a security program.",
+      },
+      {
+        question: "Does an accounting firm need a written security plan?",
+        answer:
+          "Yes. The IRS says the law requires tax and accounting professionals to have a written information security plan, regardless of the firm's size. The plan can match the size of the firm, so a sole practitioner's can be much shorter than a large firm's.",
+      },
+      {
+        question: "Should we choose an IT provider that only serves our industry?",
+        answer:
+          "Not necessarily. Look for a provider that knows your rules, your main software, and your busy season. Experience in several industries can help, because good ideas often carry over.",
+      },
+      {
+        question: "What should every Charlotte business have in place?",
+        answer:
+          "Start with multi-factor sign-in, tested backups, someone who responds to security alerts at any hour, and a clear process for shutting off accounts when people leave. Then add what your industry's rules and customers require.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 23 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-06-07. Flip draft: false and redeploy that day.
+  {
+    slug: 'voip-for-business-teams-phone',
+    title: "VoIP for Business: Is Teams Phone the Right Choice?",
+    category: 'Managed IT',
+    excerpt:
+      "VoIP for business comes in two main forms: Teams Phone, or a dedicated system. Compare them, see what you'll pay for, and learn how to switch smoothly.",
+    heroImage: '/images/hero/services/pexels-diva-plavalaguna-6937858.jpg',
+    publishedDate: '2027-06-07',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "Is Teams Phone the same as VoIP?",
+        answer:
+          "Teams Phone is one type of VoIP. VoIP means calls travel over the internet, and Teams Phone does that inside Microsoft Teams. Other VoIP systems use their own apps and phones.",
+      },
+      {
+        question: "Do we need desk phones with Teams Phone?",
+        answer:
+          "Not for everyone. Most people can make calls from a computer with a headset or from the mobile app. Front desks, shared spaces, and warehouses usually still need a physical phone.",
+      },
+      {
+        question: "Can we keep our phone numbers?",
+        answer:
+          "Usually, yes. Moving a number to a new provider is common, and it takes some planning. Keep your old service active until the move is finished, because canceling early can cost you the number.",
+      },
+      {
+        question: "What happens to our phones if the internet goes down?",
+        answer:
+          "VoIP calls need a connection, so decide in advance where calls should go. Most systems can send them to cell phones or voicemail, and the mobile app can keep working on cellular data. A second internet connection helps if the phone is critical to your business.",
+      },
+      {
+        question: "Do 911 rules apply to office phone systems?",
+        answer:
+          "Yes. Federal rules for systems made, sold, leased, or installed after February 16, 2020 require direct 911 dialing, and location details with the call. They also require an alert to someone such as the front desk, if the system can send one without an upgrade.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 22 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-05-24. Flip draft: false and redeploy that day.
+  {
+    slug: 'it-due-diligence-before-acquisition',
+    title: "IT Due Diligence Before an Acquisition: What Buyers Miss",
+    category: 'Business Insights',
+    excerpt:
+      "IT due diligence shows what a company's technology will cost you after closing. See what buyers miss, what to ask for, and how findings can change the deal.",
+    heroImage: '/images/hero/consulting/pexels-ketut-subiyanto-4963438.jpg',
+    publishedDate: '2027-05-24',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is IT due diligence?",
+        answer:
+          "IT due diligence is a review of a company's technology before an acquisition. It covers equipment, software, contracts, security, compliance, staff, and the cost of combining systems, so the buyer can adjust the price, the terms, or the plan before closing.",
+      },
+      {
+        question: "When should IT due diligence start?",
+        answer:
+          "Start it alongside the financial and legal review, while you can still change the price and terms. Waiting until the final week usually means relying on the seller's own answers, with no time to check them.",
+      },
+      {
+        question: "How long does IT due diligence take?",
+        answer:
+          "It depends on the size of the company, the number of locations, and how quickly the seller shares information. If time is short, focus first on signs of an intruder, contracts and licenses, and time with the person who runs IT.",
+      },
+      {
+        question: "Can IT findings change the price of a deal?",
+        answer:
+          "Yes. Old equipment, licenses that don't transfer, and security gaps all have a cost you can estimate. Buyers use those findings to lower the price, add a condition to closing, ask for protection in the agreement, or plan a budget for the first year.",
+      },
+      {
+        question: "What if the seller won't share IT details?",
+        answer:
+          "Treat it as a finding. There may be a good reason, such as keeping the sale confidential, so offer a confidentiality agreement or a limited review. If the answer is still no, ask your attorney about stronger protection in the agreement, and consider whether the deal is worth the risk.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 21 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-05-10. Flip draft: false and redeploy that day.
+  {
+    slug: 'cybersecurity-consulting-vs-managed-security',
+    title: "Cybersecurity Consulting vs. Managed Security: What You Need",
+    category: 'Cybersecurity',
+    excerpt:
+      "Cybersecurity consulting tells you what to fix. Managed security runs your defenses. Learn which one you need, what each delivers, and when a vCISO fits.",
+    heroImage: '/images/hero/services/pexels-divinetechygirl-1181320.jpg',
+    publishedDate: '2027-05-10',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What does a cybersecurity consultant do?",
+        answer:
+          "A cybersecurity consultant answers a defined question about your security, such as where you are most exposed or what you need before an audit. The work usually ends with an assessment, a plan, a policy, or test results. Carrying out the plan is a separate job.",
+      },
+      {
+        question: "What is a virtual CISO?",
+        answer:
+          "A virtual CISO, or vCISO, is a part-time chief information security officer. They set security priorities, build the budget, report to leadership, and direct the vendors and staff who do the daily work, without the cost of a full-time executive.",
+      },
+      {
+        question: "Do we need both cybersecurity consulting and managed security?",
+        answer:
+          "Many companies use both at different times. Managed security provides daily protection, and consulting helps when you face a specific decision, deadline, or change. If nobody is watching your systems today, start with managed security.",
+      },
+      {
+        question: "Can one company provide both?",
+        answer:
+          "Yes, and it can make the work simpler, because the people who find a problem can also fix it. Ask the firm to say openly when it is recommending its own services, and make sure you own the report and are free to hire someone else.",
+      },
+      {
+        question: "Who is responsible if there is a breach?",
+        answer:
+          "Your company remains responsible for its data and its legal duties, even when a provider runs your security. Your agreement may give the provider specific obligations, so have an attorney review it. Name one leader inside the company to oversee the work.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 20 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-04-26. Flip draft: false and redeploy that day.
+  {
+    slug: 'business-continuity-disaster-recovery-testing',
+    title: "Business Continuity and Disaster Recovery: What to Test First",
+    category: 'Managed IT',
+    excerpt:
+      "Business continuity and disaster recovery are not the same as backup. Learn what each one covers, how long recovery should take, and what to test each year.",
+    heroImage: '/images/supporting/industries/pexels-fauxels-3184299.jpg',
+    publishedDate: '2027-04-26',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "Is backup the same as disaster recovery?",
+        answer:
+          "No. Backup is a copy of your data. Disaster recovery is the plan for rebuilding the systems that use it, in the right order and within a set time. You can have a perfect backup and still be offline for weeks if nobody has planned the recovery.",
+      },
+      {
+        question: "What is the difference between business continuity and disaster recovery?",
+        answer:
+          "Disaster recovery brings your technology back. Business continuity keeps the company operating in the meantime, including how you serve customers, reach employees, and do essential work by hand. Disaster recovery is one part of business continuity.",
+      },
+      {
+        question: "How often should we test our disaster recovery plan?",
+        answer:
+          "A good starting point is restoring a few files every month, restoring one important system every quarter, and walking through a scenario with leadership every year. Test again after any major change to your systems.",
+      },
+      {
+        question: "What are RTO and RPO?",
+        answer:
+          "RTO, or recovery time objective, is how long a system can be down before it seriously hurts the business. RPO, or recovery point objective, is how much recent data you can afford to lose. Leadership should set both, because shorter targets cost more.",
+      },
+      {
+        question: "Does HIPAA require a disaster recovery plan?",
+        answer:
+          "Yes. The HIPAA Security Rule requires a data backup plan, a disaster recovery plan, and an emergency mode operation plan. Testing those plans is an addressable requirement, so you must either do it or document why a different approach is reasonable.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 19 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-04-12. Flip draft: false and redeploy that day.
+  {
+    slug: 'it-assessment-what-to-expect',
+    title: "IT Assessment: What It Covers and What You Should Get",
+    category: 'Business Insights',
+    excerpt:
+      "What an IT assessment should cover, how long it takes, what to prepare, and the documents you should have in hand when it ends.",
+    heroImage: '/images/hero/blog/jakub-zerdzicki-EL16ACtwLxg-unsplash.jpg',
+    publishedDate: '2027-04-12',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is included in an IT assessment?",
+        answer:
+          "A full IT assessment covers equipment and software, network and cloud, security, backup and recovery, compliance, spending and vendors, and how support is staffed. It should end with an inventory, a ranked list of risks, a plan with costs, a leadership summary, and a review meeting.",
+      },
+      {
+        question: "How long does an IT assessment take?",
+        answer:
+          "For a mid-size company, plan on weeks instead of days. The number of locations, systems, and compliance rules makes the biggest difference. Gathering invoices, contracts, and past audit reports before you start will shorten it.",
+      },
+      {
+        question: "How often should a company do an IT assessment?",
+        answer:
+          "Many companies do a full assessment every two to three years, with a lighter review each year. Do one sooner if you're facing an acquisition, a change of provider, fast growth, or a new compliance requirement.",
+      },
+      {
+        question: "Is an IT assessment the same as a security audit?",
+        answer:
+          "No. An IT assessment looks at your whole technology environment, including cost, age, support, and fit with your business plans. A security audit checks your protections against a specific standard. An assessment often shows whether you need an audit.",
+      },
+      {
+        question: "Do we have to hire the company that did the assessment?",
+        answer:
+          "No. You should own the report, inventory, and plan, and be free to act on them with any provider or your own team. Confirm that in writing before the assessment starts.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 18 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-03-29. Flip draft: false and redeploy that day.
+  // PRE-PUBLISH VERIFY: CMMC and HIPAA status (see _source.ts header).
+  {
+    slug: 'year-round-it-compliance',
+    title: "IT Compliance All Year: What Compliance as a Service Covers",
+    category: 'Cybersecurity',
+    excerpt:
+      "IT compliance doesn't end with the audit. See what compliance as a service covers for HIPAA, CMMC, and cyber insurance, and what stays your job.",
+    heroImage: '/images/hero/blog/zulfugar-karimov--nBClEqKKVM-unsplash.jpg',
+    publishedDate: '2027-03-29',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is compliance as a service?",
+        answer:
+          "Compliance as a service is an ongoing arrangement where a provider runs your compliance program through the year. That usually includes monitoring, updates, risk analysis, policy reviews, employee training, and collecting the evidence auditors, insurers, and customers ask for.",
+      },
+      {
+        question: "How often does HIPAA require a risk analysis?",
+        answer:
+          "The HIPAA Security Rule doesn't set a fixed schedule. It requires an accurate and thorough risk analysis, plus periodic evaluation when your operations or environment change. Many organizations update it every year and after any major change.",
+      },
+      {
+        question: "How often is a CMMC affirmation due?",
+        answer:
+          "A senior official must affirm compliance after each assessment and every year after that. Level 1 contractors also complete a self-assessment every year, and Level 2 contractors complete one every three years.",
+      },
+      {
+        question: "What is changing in the HIPAA Privacy Rule in 2027?",
+        answer:
+          "A final rule issued in November 2026 cuts the time to answer patient record requests from 30 days to 15 calendar days, with one 30-day extension. It also requires fee schedules to be posted and ends the signed acknowledgment of the Notice of Privacy Practices. Organizations must comply by July 19, 2027.",
+      },
+      {
+        question: "Can we outsource responsibility for compliance?",
+        answer:
+          "No. You can outsource most of the work, but your company is still responsible for the result. Leaders still decide which risks to accept, approve policies, and sign affirmations and insurance applications.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 17 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-03-15. Flip draft: false and redeploy that day.
+  // PRE-PUBLISH VERIFY: CMMC status (see _source.ts). BLS share verified Dec 16.
+  {
+    slug: 'managed-soc-vs-mdr-vs-siem',
+    title: "Do You Need a 24/7 SOC? Managed SOC, MDR, and SIEM Explained",
+    category: 'Cybersecurity',
+    excerpt:
+      "Do you need a 24/7 SOC? What managed SOC, MDR, and SIEM each do, who answers the alert at 2 a.m., and how a mid-size company decides what to buy.",
+    heroImage: '/images/hero/blog/freestocks-I_pOqP6kCOI-unsplash.jpg',
+    publishedDate: '2027-03-15',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is SOC as a service?",
+        answer:
+          "SOC as a service, also called a managed SOC, gives you a security operations center run by an outside provider. Its analysts watch your systems around the clock, investigate alerts, and respond to threats, so you don't have to hire and schedule your own team.",
+      },
+      {
+        question: "What is the difference between MDR and a SOC?",
+        answer:
+          "A SOC is a team that watches your security as a whole. MDR, or managed detection and response, is a service that finds and stops threats, usually starting with computers and servers. Most MDR providers have a SOC behind them, so ask how much of your environment each one covers.",
+      },
+      {
+        question: "What is the difference between a SIEM and a SOC?",
+        answer:
+          "A SIEM is software that collects activity records and flags suspicious patterns. A SOC is the team that investigates those flags and acts on them. A SIEM without people watching it can record an attack, but it won't stop one.",
+      },
+      {
+        question: "Does HIPAA require 24/7 monitoring?",
+        answer:
+          "Not in those words. The HIPAA Security Rule requires regular review of system activity, controls that record activity, and a process for responding to security incidents. Round-the-clock monitoring is one strong way to meet those requirements and document it.",
+      },
+      {
+        question: "Can our IT team handle security monitoring?",
+        answer:
+          "During business hours, often yes. Around the clock is harder, because covering one position every hour of the week takes at least five people. Many companies keep IT decisions in-house and use a provider for overnight and weekend coverage.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 16 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-03-01. Flip draft: false and redeploy that day.
+  {
+    slug: 'managed-network-services-vs-network-engineering',
+    title: "Managed Network Services vs. Network Engineering",
+    category: 'Managed IT',
+    excerpt:
+      "Network engineering designs and builds your network. Managed network services keep it running. Learn which one you need, or whether you need both.",
+    heroImage: '/images/hero/services/creatopy-mlwrIzr7yNs-unsplash.jpg',
+    publishedDate: '2027-03-01',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What are managed network services?",
+        answer:
+          "Managed network services are the ongoing monitoring, maintenance, and support of a business network by an outside provider, usually for a recurring monthly fee. They typically cover switches, firewalls, wireless, and internet connections, along with updates, troubleshooting, and regular reporting.",
+      },
+      {
+        question: "What does a network engineer do?",
+        answer:
+          "A network engineer designs, builds, and improves business networks. That includes planning a network for a new location, replacing aging equipment, connecting offices and cloud systems, separating sensitive systems, and finding the cause of recurring performance problems.",
+      },
+      {
+        question: "Do we need both managed network services and network engineering?",
+        answer:
+          "Many growing companies need both over time, but not always at once. Engineering gets the network right for the business, and managed services keep it that way. If your network fits the business and only lacks attention, you can start with management alone.",
+      },
+      {
+        question: "Which should come first?",
+        answer:
+          "Start with engineering if the network is failing, undersized, or out of support. Start with management if the network is sound but nobody is monitoring or updating it. If you don't know which applies, a short network assessment will tell you.",
+      },
+      {
+        question: "Can our internal IT team stay in control?",
+        answer:
+          "Yes. You can outsource all or part of network management. Many internal IT teams keep decisions and day-to-day user support, and have a provider handle monitoring, updates, and advanced troubleshooting. Your company should always hold its own administrator access and documentation.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 15 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-02-15. Flip draft: false and redeploy that day.
+  // LIGHT DRAFT: waiting on AI readiness tool details from Zack.
+  {
+    slug: 'ai-roadmap-90-day-plan',
+    title: "AI Roadmap: A 90-Day Plan for Mid-Size Companies",
+    category: 'AI',
+    excerpt:
+      "An AI roadmap for companies of 50 to 500 people: what to do in the first 30, 60, and 90 days, who owns it, and how to decide which pilots deserve a budget.",
+    heroImage: '/images/hero/blog/aerps-com-bUUrG6CMHiA-unsplash.jpg',
+    publishedDate: '2027-02-15',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What should an AI roadmap include?",
+        answer:
+          "An AI roadmap should name the business problems you want AI to solve, the order you'll tackle them in, an owner for each, the data and security work they depend on, and how you'll measure results. It should also say what happens if a pilot doesn't work.",
+      },
+      {
+        question: "How long does it take to build an AI roadmap?",
+        answer:
+          "A mid-size company can build a useful first version in about 90 days: 30 days to take stock and choose a use case, 30 days to run a small pilot, and 30 days to measure the result and plan the rest of the year.",
+      },
+      {
+        question: "Who should own the AI roadmap?",
+        answer:
+          "A business executive should own it, usually the CEO, COO, or CFO, with IT responsible for data, security, and integration. Each use case also needs its own owner in the department that will use it.",
+      },
+      {
+        question: "Do we need AI governance before we start a pilot?",
+        answer:
+          "You need basic rules first: which tools are approved, what data can't go into them, and who reviews the output. In RSM's 2026 middle market survey, 67% of respondents said they establish AI governance controls before pilots or production. A full governance program can develop as you go.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 14 of the editorial roadmap ────────────────────────────────────
+  // Scheduled for 2027-02-01. Flip draft: false and redeploy that day.
+  {
+    slug: 'engineering-staff-augmentation',
+    title: "IT Staff Augmentation for Engineering: When It Beats a Hire",
+    category: 'Managed IT',
+    excerpt:
+      "Built by an integrator, now on its own? How engineering staff augmentation keeps complex systems running, what it costs against a hire, and when to hire.",
+    heroImage: '/images/hero/services/pexels-mizunokozuki-12902858.jpg',
+    publishedDate: '2027-02-01',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: "What is engineering staff augmentation?",
+        answer:
+          "Engineering staff augmentation places an experienced engineer from an outside provider inside your team. They work in your tools and follow your priorities, on a part-time, full-time, short-term, or ongoing basis, without joining your payroll.",
+      },
+      {
+        question: "How is staff augmentation different from managed services?",
+        answer:
+          "With staff augmentation, your team stays in charge and an outside engineer adds skills and capacity. With managed services, the provider takes responsibility for running an agreed part of your IT. Many companies use both.",
+      },
+      {
+        question: "Can staff augmentation be part-time and ongoing?",
+        answer:
+          "Yes. It's often used for short projects, but it also works as a standing arrangement, such as two days a week or a few days a month. That suits complex systems that need regular senior attention but don't create a full-time job.",
+      },
+      {
+        question: "How much does a full-time network engineer cost?",
+        answer:
+          "The Bureau of Labor Statistics reports median pay of $134,050 for computer network architects, a group that includes network engineers (May 2025). With benefits at 30% of total compensation, a hire at the median costs about $191,500 a year, before recruiting and training.",
+      },
+      {
+        question: "Who owns the documentation when the engagement ends?",
+        answer:
+          "Your company should. Agree on it before work starts, keep diagrams and configurations in systems you control, and make sure your company holds the administrator accounts. A clean handoff should be part of the agreement.",
+      },
+    ],
+    draft: true,
+  },
+  // ── Post 13: first post of the Jan to Jun 2027 sprint ──────────────────
+  // Scheduled for 2027-01-18. Flip draft: false and redeploy on Jan 18.
+  {
+    slug: 'vcio-vs-fractional-cio-vs-it-director',
+    title: 'vCIO, Fractional CIO, or IT Director: Which Do You Need?',
+    category: 'Business Insights',
+    excerpt:
+      'A vCIO, a fractional CIO, and an IT director do different jobs. Here is how a 50 to 500 person company decides which one it needs, and what each costs.',
+    heroImage: '/images/hero/blog/mediensturmer-aWf7mjwwJJo-unsplash.jpg',
+    publishedDate: '2027-01-18',
+    author: { name: 'Mike Savino', title: 'CEO, ITSco' },
+    faqs: [
+      {
+        question: 'What is a vCIO?',
+        answer:
+          "A vCIO, or virtual chief information officer, is a part-time technology executive who owns IT strategy, the IT budget, and the roadmap for a company that doesn't have a full-time CIO. Most vCIOs are provided by a managed IT partner and work on a regular rhythm: quarterly business reviews, an annual budget and roadmap, and input on major vendor and security decisions.",
+      },
+      {
+        question: 'How much does a vCIO cost?',
+        answer:
+          "It depends on how it's delivered. When a managed IT partner provides it, vCIO service is often included in the managed services agreement or priced as a defined monthly service, so ask exactly what's in scope. Independent fractional CIOs typically charge $6,000 to $12,000 a month, based on published benchmarks. For comparison, a full-time IT director at the BLS median salary costs about $250,000 a year with benefits.",
+      },
+      {
+        question: "What's the difference between a vCIO and an IT director?",
+        answer:
+          'A vCIO is an executive who decides what technology the business should invest in and why. An IT director is a full-time manager who runs IT operations: the team, systems, projects, and vendors. Many growing companies need both, with the IT director carrying out the roadmap the vCIO helps set.',
+      },
+      {
+        question: 'Does a vCIO replace an internal IT team?',
+        answer:
+          "No. A vCIO works at the executive level and doesn't handle day-to-day support. Operations stay with your internal IT staff, your managed IT partner, or both. The vCIO makes sure that work is pointed at the right business priorities.",
+      },
+      {
+        question: 'Who does a vCIO report to?',
+        answer:
+          'Usually the CEO, or the COO or CFO at companies where technology sits under operations or finance. The vCIO should have a seat in budget planning and in the leadership meetings where technology decisions are made. Reporting to the IT director instead turns the role into an advisor to IT rather than to the business.',
+      },
+    ],
+    draft: true,
+  },
   // ── Post 12 of the editorial roadmap — CAPSTONE ─────────────────────────
   // Scheduled for 2027-01-04. Flip draft: false and redeploy on Jan 4.
   //
@@ -141,7 +619,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     title: 'Building a 2027 IT Roadmap: What CEOs Should Include',
     category: 'Business Insights',
     excerpt:
-      "A 2027 IT roadmap isn't a template — it's a framework for the decisions the year will demand. Here's what every CEO of a 50–500 person company should include in theirs.",
+      "A 2027 IT roadmap is a framework for the decisions the year will demand. Here's what every CEO of a 50–500 person company should include in theirs.",
     heroImage: '/images/hero/blog/airfocus-v89zhr0iBFY-unsplash.jpg',
     publishedDate: '2027-01-04',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
@@ -149,7 +627,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'What is an IT roadmap?',
         answer:
-          "An IT roadmap is a framework for the technology decisions a business will face over time — organized by horizon (this quarter, next quarter, this year, three years out), with every major line tied to a business outcome. It's distinct from a project list (what IT wants to do) and a budget (how much to spend); the roadmap answers why and when.",
+          "An IT roadmap is a framework for the technology decisions a business will face over time. It's organized by horizon (this quarter, next quarter, this year, three years out), and every major line ties to a business outcome. A project list covers what IT wants to do, and a budget covers how much to spend. The roadmap answers why and when.",
       },
       {
         question: 'What should a 2027 IT roadmap include?',
@@ -164,13 +642,13 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: "Who should build a company's IT roadmap?",
         answer:
-          "Ideally the person who will own its ongoing rhythm — a full-time CIO if you have one with strategic bandwidth (rare below 500 employees), or more commonly a fractional CIO who owns both the roadmap and its review cadence. A one-off consultant can build the document but not the rhythm, so it works only as an entry point. The roadmap your MSP builds without you is the one you won't defend under budget pressure.",
+          "Ideally, the person who will own its ongoing rhythm. That's a full-time CIO if you have one with strategic bandwidth (rare below 500 employees) or, more commonly, a fractional CIO who owns both the roadmap and its review cadence. A one-off consultant can build the document but not the rhythm, so it works only as an entry point. The roadmap your MSP builds without you is the one you won't defend under budget pressure.",
       },
     ],
     draft: true,
   },
   // ── Post 11 of the editorial roadmap ─────────────────────────────────────
-  // Scheduled for 2026-12-21. Flip draft: false and redeploy on Dec 21.
+  // Published 2026-12-18 (moved up from Dec 21 with Chris's OK).
   //
   // PRE-PUBLISH VERIFY: AWS reorganizes pricing pages regularly. Confirm
   // the aws.amazon.com/ec2/pricing URL still resolves to the egress
@@ -188,15 +666,15 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     title: 'Cloud Migration Cost in 2027: How to Plan the Budget',
     category: 'Cloud',
     excerpt:
-      "Cloud migration costs blow budgets in predictable ways. Here's what CFOs of 50–500 person companies should budget for a 2027 migration — including the hidden line items.",
+      "Cloud migration costs blow budgets in predictable ways. Here's what CFOs of 50–500 person companies should budget for a 2027 migration, including the hidden line items.",
     heroImage: '/images/hero/blog/scott-graham-5fNmWej4tAA-unsplash.jpg',
-    publishedDate: '2026-12-21',
+    publishedDate: '2026-12-18',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
     faqs: [
       {
         question: 'How much does cloud migration cost in 2027?',
         answer:
-          "It varies widely by workload, but the structure is consistent: assessment and planning typically run $15K–$40K, execution should be budgeted at roughly 1.5x the vendor's engineering estimate, and a 3–12 month dual-run period means paying for both environments at once. The costs that blow budgets are the ones left off proposals — data egress, integration overrun, and that dual-run overlap.",
+          "It varies widely by workload, but the structure is consistent: assessment and planning typically run $15K–$40K, execution should be budgeted at roughly 1.5x the vendor's engineering estimate, and a 3–12 month dual-run period means paying for both environments at once. The costs that blow budgets are the ones left off proposals: data egress, integration overrun, and the dual-run overlap.",
       },
       {
         question: 'What are the hidden costs of cloud migration?',
@@ -206,15 +684,15 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'Is cloud always cheaper than on-prem?',
         answer:
-          "No — and that assumption stopped being universally true around 2023. Flexera's 2026 report found wasted cloud spend rose to 29% and that ~21% of workloads have been repatriated. Steady-state databases, scheduled batch processing, high-egress pipelines, and fixed high-utilization compute are often cheaper on-prem. Cloud still wins for bursty, unpredictable, globally distributed, or experimental workloads. It's a per-workload decision, not a directional one.",
+          "No. That assumption stopped being universally true around 2023. Flexera's 2026 report found wasted cloud spend rose to 29% and that ~21% of workloads have been repatriated. Steady-state databases, scheduled batch processing, high-egress pipelines, and fixed high-utilization compute are often cheaper on-prem. Cloud still wins for bursty, unpredictable, globally distributed, or experimental workloads. Make the call workload by workload.",
       },
       {
         question: 'When should a company consider cloud repatriation?',
         answer:
-          "When a workload has become predictable and steady-state — the elasticity premium you're paying no longer buys anything. The canonical example is 37signals, which cut its bill from $3.2M to $1.3M a year by moving predictable workloads off AWS. A practical trigger: build a 12-month repatriation review into every migration, flagging workloads whose costs and usage patterns suggest they'd run cheaper on owned hardware.",
+          "When a workload has become predictable and steady-state, so the premium you pay for elasticity no longer buys anything. The canonical example is 37signals, which cut its bill from $3.2M to $1.3M a year by moving predictable workloads off AWS. A practical trigger: build a 12-month repatriation review into every migration, flagging workloads whose costs and usage patterns suggest they'd run cheaper on owned hardware.",
       },
     ],
-    draft: true,
+    draft: false,
   },
   // ── Post 10 of the editorial roadmap ─────────────────────────────────────
   // Published Dec 2026. Facts re-verified Dec 7 (see _source.ts header);
@@ -232,7 +710,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'What is shadow AI?',
         answer:
-          "Shadow AI is the use of AI tools by employees without IT or executive approval or oversight: pasting company data into ChatGPT, running code through a personal Copilot account, uploading files to a free AI service. MIT found that workers at more than 90% of the companies it surveyed use personal AI tools for work, often without IT's knowledge. IBM's 2025 breach report found that one in five organizations had a breach caused by shadow AI, and companies with heavy shadow AI use paid about $670,000 more per breach.",
+          "Shadow AI is the use of AI tools by employees without IT or executive approval or oversight: pasting company data into ChatGPT, running code through a personal Copilot account, or uploading files to a free AI service. MIT found that workers at more than 90% of companies do this regardless of official policy, and IBM found shadow AI involved in 20% of data breaches, adding an average of $670,000 to the cost.",
       },
       {
         question: "What should a small or mid-sized company's AI governance policy include?",
@@ -242,7 +720,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
       {
         question: 'Which AI governance framework should a 50–500 person company use?',
         answer:
-          "Start with the NIST AI Risk Management Framework. It's free, practical, and doesn't assume enterprise scale. ISO/IEC 42001 is worth adopting if a customer or contract will require certification, and the EU AI Act's risk-classification approach is a useful mental model even for US-only companies. Pick one as scaffolding and adapt it to your size rather than inventing your own.",
+          "Start with the NIST AI Risk Management Framework. It's free and practical, and it doesn't assume enterprise scale. ISO/IEC 42001 is worth adopting if a customer or contract will require certification, and the EU AI Act's risk-classification approach is a useful mental model even for US-only companies. Pick one as scaffolding and adapt it to your size rather than inventing your own.",
       },
       {
         question: 'Who should be accountable for AI governance: IT, legal, or the CEO?',
