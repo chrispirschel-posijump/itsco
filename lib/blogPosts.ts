@@ -648,7 +648,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     draft: true,
   },
   // ── Post 11 of the editorial roadmap ─────────────────────────────────────
-  // Scheduled for 2026-12-21. Flip draft: false and redeploy on Dec 21.
+  // Published 2026-12-18 (moved up from Dec 21 with Chris's OK).
   //
   // PRE-PUBLISH VERIFY: AWS reorganizes pricing pages regularly. Confirm
   // the aws.amazon.com/ec2/pricing URL still resolves to the egress
@@ -668,7 +668,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
     excerpt:
       "Cloud migration costs blow budgets in predictable ways. Here's what CFOs of 50–500 person companies should budget for a 2027 migration, including the hidden line items.",
     heroImage: '/images/hero/blog/scott-graham-5fNmWej4tAA-unsplash.jpg',
-    publishedDate: '2026-12-21',
+    publishedDate: '2026-12-18',
     author: { name: 'Mike Savino', title: 'CEO, ITSco' },
     faqs: [
       {
@@ -692,7 +692,7 @@ export const BLOG_POSTS: readonly BlogPost[] = [
           "When a workload has become predictable and steady-state, so the premium you pay for elasticity no longer buys anything. The canonical example is 37signals, which cut its bill from $3.2M to $1.3M a year by moving predictable workloads off AWS. A practical trigger: build a 12-month repatriation review into every migration, flagging workloads whose costs and usage patterns suggest they'd run cheaper on owned hardware.",
       },
     ],
-    draft: true,
+    draft: false,
   },
   // ── Post 10 of the editorial roadmap ─────────────────────────────────────
   // Published Dec 2026. Facts re-verified Dec 7 (see _source.ts header);
